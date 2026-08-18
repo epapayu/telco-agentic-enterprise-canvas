@@ -2,7 +2,7 @@
 
 > **An interactive, enterprise-grade AI architectural canvas and operating blueprint designed for modern Telecommunications Service Providers (CSPs / Telcos) transitioning from traditional manual/scripted workflows to autonomous Multi-Agent Systems (MAS).**
 
-[![Cloud Run](https://img.shields.io/badge/Deployed%20on-Google%20Cloud%20Run-blue?logo=googlecloud&style=flat-square)](https://telco-agentic-canvas-169810745361.asia-southeast1.run.app)
+[![Cloud Run](https://img.shields.io/badge/Deploy%20Target-Google%20Cloud%20Run-blue?logo=googlecloud&style=flat-square)](https://cloud.google.com/run)
 [![React](https://img.shields.io/badge/React-19-61dafb?logo=react&style=flat-square)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178c6?logo=typescript&style=flat-square)](https://www.typescriptlang.org/)
 [![Google ADK](https://img.shields.io/badge/Agent%20Framework-Google%20ADK-4285f4?logo=google&style=flat-square)](https://github.com/google/agent-development-kit)
@@ -205,20 +205,52 @@ npm run build
 
 ## 🚢 Google Cloud Run Deployment
 
-The application is containerized with a lightweight multi-stage Docker build:
+The application is containerized with a lightweight multi-stage Docker build and can be deployed directly to Google Cloud Run in any GCP project environment.
 
+### 1. Set Your Project Environment Variables
 ```bash
-# 1. Build and push container image with Cloud Build
-gcloud builds submit \
-  --project=project-elevate-502606 \
-  --region=asia-southeast1 \
-  --tag=asia-southeast1-docker.pkg.dev/project-elevate-502606/cloud-run-source-deploy/telco-agentic-canvas:latest
+# Set your target Google Cloud Project ID and Region
+export PROJECT_ID="<YOUR_GCP_PROJECT_ID>"   # e.g., my-telecom-agentic-project
+export REGION="<YOUR_GCP_REGION>"           # e.g., us-central1 or asia-southeast1
+export SERVICE_NAME="telco-agentic-canvas"
 
-# 2. Deploy to Google Cloud Run
-gcloud run deploy telco-agentic-canvas \
-  --image=asia-southeast1-docker.pkg.dev/project-elevate-502606/cloud-run-source-deploy/telco-agentic-canvas:latest \
-  --project=project-elevate-502606 \
-  --region=asia-southeast1 \
+# Set current gcloud project context
+gcloud config set project ${PROJECT_ID}
+```
+
+### 2. Enable Required Google Cloud Services
+```bash
+gcloud services enable \
+  run.googleapis.com \
+  cloudbuild.googleapis.com \
+  artifactregistry.googleapis.com \
+  --project=${PROJECT_ID}
+```
+
+### 3. Deploy to Cloud Run
+
+#### Option A: Direct Source Deploy (Recommended)
+```bash
+gcloud run deploy ${SERVICE_NAME} \
+  --source . \
+  --project=${PROJECT_ID} \
+  --region=${REGION} \
+  --allow-unauthenticated
+```
+
+#### Option B: Build Image with Cloud Build & Deploy Container
+```bash
+# 1. Build and push container image to Artifact Registry
+gcloud builds submit \
+  --project=${PROJECT_ID} \
+  --region=${REGION} \
+  --tag=${REGION}-docker.pkg.dev/${PROJECT_ID}/cloud-run-source-deploy/${SERVICE_NAME}:latest
+
+# 2. Deploy container image to Cloud Run
+gcloud run deploy ${SERVICE_NAME} \
+  --image=${REGION}-docker.pkg.dev/${PROJECT_ID}/cloud-run-source-deploy/${SERVICE_NAME}:latest \
+  --project=${PROJECT_ID} \
+  --region=${REGION} \
   --allow-unauthenticated
 ```
 
