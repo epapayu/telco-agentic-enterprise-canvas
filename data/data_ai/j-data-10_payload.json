@@ -1,0 +1,8 @@
+{
+  "user_query": "Where is 5G cell tower churn telemetry stored?",
+  "found_table": "bigquery-public-data.telecom_analytics.cell_tower_churn_v2",
+  "confidence_score": 0.96,
+  "schema_columns_count": 38,
+  "sample_sql_snippet": "SELECT cell_id, churn_score FROM `telecom_analytics.cell_tower_churn_v2` WHERE _PARTITIONDATE = CURRENT_DATE()",
+  "status": "SCHEMA_DISCOVERED"
+}

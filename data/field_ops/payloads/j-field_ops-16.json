@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-field_ops-16",
+  "process_code": "FIELD-J16",
+  "process_name": "Technician Hazard Safety Inspection & Checklist Journey",
+  "domain": "Assurance",
+  "etom_l2": "Resource Trouble Management",
+  "etom_l3": "Field Safety Compliance",
+  "oda_component": "ODA Operations (Safety)",
+  "target_system": "SafetyCulture iAuditor / Vision AI",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 205,
+    "records_processed": 2250,
+    "error_rate_pct": 0
+  }
+}

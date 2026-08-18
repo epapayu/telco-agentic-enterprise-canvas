@@ -1,0 +1,8 @@
+{
+  "destination_country": "Brazil (+55)",
+  "selected_carrier": "Telefonica Brazil Wholesale",
+  "rate_per_min_usd": 0.012,
+  "carrier_asr_pct": 94.5,
+  "margin_pct": 35,
+  "status": "SIP_TRUNK_ROUTED"
+}

@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-cx-17",
+  "process_code": "CX-J17",
+  "process_name": "Family Plan Billing Split & Sub-Account Management Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Account Management",
+  "etom_l3": "Sub-Account & Family Controls",
+  "oda_component": "ODA Engagement (Self-Care)",
+  "target_system": "Amdocs Billing & Revenue Management",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 217,
+    "records_processed": 2500,
+    "error_rate_pct": 0
+  }
+}

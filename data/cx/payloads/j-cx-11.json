@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-cx-11",
+  "process_code": "CX-J11",
+  "process_name": "Smart IVR Intent Recognition & Predictive Routing Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Customer Relationship Management",
+  "etom_l3": "Contact Routing & Interaction",
+  "oda_component": "ODA Engagement (IVR)",
+  "target_system": "Genesys Cloud / Avaya Experience Platform",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 145,
+    "records_processed": 1000,
+    "error_rate_pct": 0
+  }
+}

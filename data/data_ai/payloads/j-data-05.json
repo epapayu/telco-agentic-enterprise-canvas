@@ -1,0 +1,8 @@
+{
+  "dataflow_job_id": "JOB-BEAM-GNMI-9018",
+  "events_processed_per_sec": 1042000,
+  "sliding_window_seconds": 60,
+  "avg_processing_latency_ms": 450,
+  "influxdb_points_written": 10000,
+  "status": "STREAMING_PIPELINE_ACTIVE"
+}

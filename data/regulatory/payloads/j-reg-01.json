@@ -1,0 +1,12 @@
+{
+  "warrant_id": "WARR-FED-2026-9018",
+  "court_jurisdiction": "US District Court Northern California",
+  "target_msisdn": "+14155559018",
+  "etsi_spec": "ETSI TS 102 232-2",
+  "intercept_types": [
+    "IRI_METADATA",
+    "CC_VOICE_STREAM"
+  ],
+  "lea_handover_status": "ENCRYPTED_STREAM_ACTIVE",
+  "hsm_audit_hash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

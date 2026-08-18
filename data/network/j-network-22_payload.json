@@ -1,0 +1,17 @@
+{
+  "topology_design_id": "DES-5GSA-GEO-EAST-WEST",
+  "primary_dc": "DAL-DC-PRIMARY",
+  "secondary_dc": "ORD-DC-SECONDARY",
+  "redundancy_mode": "DUAL_ACTIVE_ANYCAST_BGP",
+  "interfaces": {
+    "n3_access_latency_ms": 1.8,
+    "n4_smf_upf_rtt_ms": 2.1,
+    "n9_inter_upf_tunnel": "GTP-U_OVER_SRV6",
+    "n6_dnn_internet_egress_gbps": 400
+  },
+  "cnfd_spec": {
+    "helm_chart_version": "v4.2.0-saif-hardened",
+    "target_cluster": "anthos-gdc-edge-prod"
+  },
+  "status": "DESIGN_VERIFIED_ZERO_TRUST_APPROVED"
+}

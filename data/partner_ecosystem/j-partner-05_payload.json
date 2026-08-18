@@ -1,0 +1,8 @@
+{
+  "developer_id": "DEV-RIDESHARE-GLOBAL",
+  "api_name": "GSMA_CAMARA_LOCATION_V1",
+  "previous_quota": "1M_CALLS_MONTHLY",
+  "upgraded_quota": "5M_CALLS_MONTHLY",
+  "new_mrc_usd": 4500,
+  "status": "QUOTA_UPGRADED_AUTONOMOUSLY"
+}

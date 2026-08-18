@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-wholesale-15",
+  "process_code": "WS-J15",
+  "process_name": "Carrier Interconnect Trunk Capacity Expansion Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Resource Provisioning",
+  "etom_l3": "Interconnect Trunk Expansion",
+  "oda_component": "ODA Production (IPX)",
+  "target_system": "Juniper PTX / Telstra Wholesale Portal",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 193,
+    "records_processed": 2000,
+    "error_rate_pct": 0
+  }
+}

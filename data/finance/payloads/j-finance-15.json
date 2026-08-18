@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-finance-15",
+  "process_code": "FIN-J15",
+  "process_name": "Enterprise Customer Tax Exemption Validation & Audit Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Financial Operations",
+  "etom_l3": "Tax Compliance & Certificate Audit",
+  "oda_component": "ODA Core Commerce",
+  "target_system": "Avalara AvaTax / Vertex Tax Gateway",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 193,
+    "records_processed": 2000,
+    "error_rate_pct": 0
+  }
+}

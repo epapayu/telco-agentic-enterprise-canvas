@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-wholesale-11",
+  "process_code": "WS-J11",
+  "process_name": "International Voice Carrier Route Least-Cost Routing (LCR) Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Resource Performance Management",
+  "etom_l3": "Voice Least-Cost Routing",
+  "oda_component": "ODA Production (Wholesale Voice)",
+  "target_system": "Digitalk Carrier Cloud / Cataleya SBC",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 145,
+    "records_processed": 1000,
+    "error_rate_pct": 0
+  }
+}

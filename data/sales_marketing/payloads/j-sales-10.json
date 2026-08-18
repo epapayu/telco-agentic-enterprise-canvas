@@ -1,0 +1,9 @@
+{
+  "event_name": "MetLife Stadium Concert",
+  "geofence_id": "GEO-STADIUM-NYC-01",
+  "subscribers_in_zone": 45000,
+  "offer_name": "VIP 5G Event Speed Pass",
+  "price_usd": 3,
+  "take_rate_pct": 14.2,
+  "status": "GEO_CAMPAIGN_ACTIVE"
+}

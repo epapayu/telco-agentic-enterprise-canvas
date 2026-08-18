@@ -1,0 +1,12 @@
+{
+  "ticket_id": "TICK-FIBER-99018",
+  "assigned_technician_id": "TECH-402-DALLAS",
+  "technician_skills": [
+    "OPTICAL_SPLICE_CERTIFIED",
+    "HEIGHTS_TOWER_SAFE"
+  ],
+  "van_inventory_verified": true,
+  "estimated_travel_time_min": 18,
+  "optimized_route_distance_km": 12.4,
+  "status": "DISPATCHED_TO_TECHNICIAN_APP"
+}

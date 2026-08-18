@@ -1,0 +1,9 @@
+{
+  "sip_call_id": "CALL-SIP-99102-NYC",
+  "calling_number": "+14155551212",
+  "called_number": "+12125553434",
+  "attestation_level": "A_LEVEL_FULL_AUTHENTICATION",
+  "orig_id": "TELCO-STI-AS-01",
+  "x509_cert_serial": "0x89A1B2C3D4E5",
+  "status": "STIR_SHAKEN_PASSPORT_SIGNED"
+}

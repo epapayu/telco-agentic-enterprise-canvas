@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-wholesale-20",
+  "process_code": "WS-J20",
+  "process_name": "Emergency Roaming Steering of Roaming (SoR) Policy Update Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Resource Performance Management",
+  "etom_l3": "Steering of Roaming Policy",
+  "oda_component": "ODA Production (SoR Gateway)",
+  "target_system": "Mobileum Steering of Roaming",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 253,
+    "records_processed": 3250,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-cloud_it-14",
+  "process_code": "CLOUD-J14",
+  "process_name": "IT Service Management (ITSM) Incident Severity Escalation Journey",
+  "domain": "Assurance",
+  "etom_l2": "Resource Trouble Management",
+  "etom_l3": "ITSM Incident Escalation",
+  "oda_component": "ODA Operations (ITSM)",
+  "target_system": "PagerDuty / ServiceNow ITSM",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 181,
+    "records_processed": 1750,
+    "error_rate_pct": 0
+  }
+}

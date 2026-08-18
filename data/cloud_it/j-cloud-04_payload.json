@@ -1,0 +1,8 @@
+{
+  "drift_detected_file": "main_firewall.tf",
+  "unauthorized_change": "ALLOW_SSH_PORT_22_0.0.0.0/0",
+  "remediation_action": "TERRAFORM_APPLY_OVERWRITE",
+  "git_commit_sha": "a1b2c3d4e5f6",
+  "remediation_time_sec": 12,
+  "status": "GOLDEN_STATE_RESTORED"
+}

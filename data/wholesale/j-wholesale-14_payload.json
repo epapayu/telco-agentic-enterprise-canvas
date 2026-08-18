@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-wholesale-14",
+  "process_code": "WS-J14",
+  "process_name": "MVNO Wholesale Network Slicing & Usage Monitoring Journey",
+  "domain": "Assurance",
+  "etom_l2": "Resource Performance Management",
+  "etom_l3": "MVNO Slice Monitoring",
+  "oda_component": "ODA Core Commerce (MVNO Portal)",
+  "target_system": "Amdocs MVNO Enablement / Cisco HSS",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 181,
+    "records_processed": 1750,
+    "error_rate_pct": 0
+  }
+}

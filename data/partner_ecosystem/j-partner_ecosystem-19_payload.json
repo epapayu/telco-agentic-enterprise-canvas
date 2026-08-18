@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-partner_ecosystem-19",
+  "process_code": "PARTNER-J19",
+  "process_name": "Enterprise SaaS Reseller Commission Settlement Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Partner Billing Management",
+  "etom_l3": "Reseller Commission Settlement",
+  "oda_component": "ODA Core Commerce",
+  "target_system": "CloudBlue Commerce / AppDirect",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 241,
+    "records_processed": 3000,
+    "error_rate_pct": 0
+  }
+}

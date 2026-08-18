@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-bss_oss-16",
+  "process_code": "BSSOSS-J16",
+  "process_name": "Automated Billing Disputes & Dispute Ledger Settlement Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Billing & Revenue Management",
+  "etom_l3": "Dispute Resolution & Adjustment",
+  "oda_component": "ODA Core Commerce",
+  "target_system": "Amdocs CRM / SAP Financials",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 205,
+    "records_processed": 2250,
+    "error_rate_pct": 0
+  }
+}

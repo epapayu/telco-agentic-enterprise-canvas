@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-hr_workforce-12",
+  "process_code": "HR-J12",
+  "process_name": "AI Engineering & Telco Cloud Skill Upskilling Campaign Journey",
+  "domain": "Strategy & Commit",
+  "etom_l2": "Workforce Development",
+  "etom_l3": "Skill Gap Analysis & Learning",
+  "oda_component": "ODA Operations (Learning)",
+  "target_system": "Pluralsight / Workday Learning",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 157,
+    "records_processed": 1250,
+    "error_rate_pct": 0
+  }
+}

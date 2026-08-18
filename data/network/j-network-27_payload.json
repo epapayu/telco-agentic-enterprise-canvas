@@ -1,0 +1,23 @@
+{
+  "proposal_id": "TDD-B2B-ENT-JPM-2026",
+  "client_name": "JPMorgan Global Technology Hub",
+  "sites_in_scope": [
+    {
+      "site_code": "HQ-NYC-FINANCIAL",
+      "primary_circuit": "100G_DEDICATED_OPTICAL_DIA",
+      "backup_circuit": "10G_PROTECTED_SDWAN",
+      "sase_gateway": "DUAL_ACTIVE_FORTIGATE_VM32",
+      "cloud_interconnect": "GOOGLE_CLOUD_INTERCONNECT_100G"
+    },
+    {
+      "site_code": "DR-NJ-DATACENTER",
+      "primary_circuit": "100G_DEDICATED_OPTICAL_DIA",
+      "backup_circuit": "5G_STANDALONE_PRIVATE_FWA",
+      "sase_gateway": "DUAL_ACTIVE_FORTIGATE_VM32",
+      "cloud_interconnect": "AWS_DIRECT_CONNECT_100G"
+    }
+  ],
+  "total_monthly_recurring_usd": 148500,
+  "sla_uptime_guarantee": "99.999%",
+  "engineering_design_status": "AUTOMATICALLY_GENERATED_APPROVED"
+}

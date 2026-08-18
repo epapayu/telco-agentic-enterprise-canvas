@@ -1,0 +1,13 @@
+{
+  "network_budget_cycle": "FY2027-2029-CAPEX",
+  "total_network_capex_envelope_usd": 850000000,
+  "allocated_domains": {
+    "ran_5g_densification_usd": 420000000,
+    "optical_dwdm_ip_transport_usd": 210000000,
+    "cloud_native_5g_core_usd": 120000000,
+    "b2b_private_5g_mec_usd": 100000000
+  },
+  "projected_portfolio_irr_pct": 16.8,
+  "projected_payback_period_years": 3.2,
+  "approval_status": "CTO_AND_CFO_EXECUTIVE_APPROVED"
+}

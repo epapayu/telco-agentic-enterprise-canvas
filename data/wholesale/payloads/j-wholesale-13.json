@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-wholesale-13",
+  "process_code": "WS-J13",
+  "process_name": "Roaming Data TAP/NRTRDE File Exchange & Settlement Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Billing & Revenue Management",
+  "etom_l3": "NRTRDE Roaming Settlement",
+  "oda_component": "ODA Core Commerce (Roaming)",
+  "target_system": "Tomia Clearinghouse / Syniverse",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 169,
+    "records_processed": 1500,
+    "error_rate_pct": 0
+  }
+}

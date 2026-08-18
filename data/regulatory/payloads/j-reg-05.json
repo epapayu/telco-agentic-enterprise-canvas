@@ -1,0 +1,13 @@
+{
+  "audit_window": "2026-07-28",
+  "ott_services_tested": [
+    "Netflix",
+    "YouTube",
+    "Twitch",
+    "Telco Vision"
+  ],
+  "throughput_variance_pct": 0.8,
+  "throttling_detected": false,
+  "paid_prioritization_found": false,
+  "net_neutrality_verdict": "100PCT_COMPLIANT"
+}

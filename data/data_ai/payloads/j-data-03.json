@@ -1,0 +1,11 @@
+{
+  "entity_id": "CUST-VIP-88102",
+  "feature_view": "churn_prediction_v2",
+  "features": {
+    "dropped_calls_7d": 14,
+    "data_usage_drop_pct_30d": 35.2,
+    "support_tickets_opened_14d": 3
+  },
+  "read_latency_ms": 3.8,
+  "status": "FEATURES_SERVED_ONLINE"
+}

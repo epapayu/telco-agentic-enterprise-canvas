@@ -1,0 +1,8 @@
+{
+  "marketplace_order_id": "MKT-CISCO-990182",
+  "gross_sale_usd": 25000,
+  "vendor_payout_70pct_usd": 17500,
+  "telco_margin_30pct_usd": 7500,
+  "software_vendor": "Cisco Systems Inc",
+  "status": "REVENUE_SPLIT_AND_PAID"
+}

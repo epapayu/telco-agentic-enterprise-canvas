@@ -1,0 +1,9 @@
+{
+  "tariff_change_id": "PRICE-ADJ-2026-03",
+  "affected_service": "International Roaming Day Pass",
+  "price_adjustment_usd": 3,
+  "states_filed_count": 12,
+  "mandatory_notice_days": 30,
+  "puc_filing_status": "FILINGS_SUBMITTED_STAMPED",
+  "effective_date": "2026-08-28"
+}

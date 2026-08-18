@@ -1,0 +1,8 @@
+{
+  "carrier_partner": "Vodafone UK (MCC 234 MNC 15)",
+  "inbound_roaming_charges_usd": 450000,
+  "outbound_roaming_charges_usd": 310000,
+  "net_payable_usd": 140000,
+  "settlement_method": "SWIFT_WIRE_MT103",
+  "status": "NETTING_COMPLETED_PAID"
+}

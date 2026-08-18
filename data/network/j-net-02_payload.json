@@ -1,0 +1,9 @@
+{
+  "span_id": "OPT-DAL-AUS-100G",
+  "current_ber": "2.4e-4",
+  "threshold": "1.0e-5",
+  "primary_route": "Dallas -> Waxahachie -> Austin",
+  "reroute_backup_path": "Dallas -> Fort Worth -> Houston -> Austin",
+  "switching_mode": "HITLESS_ROADM_50MS",
+  "status": "PATH_REROUTED_SUCCESSFULLY"
+}

@@ -1,0 +1,9 @@
+{
+  "cluster_name": "gke-telco-prod-us-east1",
+  "on_demand_nodes_terminated": 80,
+  "spot_nodes_provisioned": 80,
+  "hourly_cost_before_usd": 145,
+  "hourly_cost_after_usd": 48.2,
+  "monthly_savings_usd": 12400,
+  "status": "SPOT_NODES_ACTIVE_HEALTHY"
+}

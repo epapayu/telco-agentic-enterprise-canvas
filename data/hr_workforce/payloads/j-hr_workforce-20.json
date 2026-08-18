@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-hr_workforce-20",
+  "process_code": "HR-J20",
+  "process_name": "Internal Talent Marketplace & Mobility Recommendation Journey",
+  "domain": "Strategy & Commit",
+  "etom_l2": "Workforce Development",
+  "etom_l3": "Internal Talent Marketplace",
+  "oda_component": "ODA Operations (Talent)",
+  "target_system": "Gloat Internal Talent Marketplace",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 253,
+    "records_processed": 3250,
+    "error_rate_pct": 0
+  }
+}

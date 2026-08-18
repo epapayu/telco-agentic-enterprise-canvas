@@ -1,0 +1,11 @@
+{
+  "data_product_name": "Customer Billing Domain",
+  "requester_group": "mkt_data_scientists@telecom.com",
+  "columns_masked": [
+    "credit_card_number",
+    "ssn",
+    "passport_num"
+  ],
+  "masking_technique": "SHA256_HASH_AND_REDACTION",
+  "dataplex_policy_status": "MASKED_ACCESS_GRANTED"
+}

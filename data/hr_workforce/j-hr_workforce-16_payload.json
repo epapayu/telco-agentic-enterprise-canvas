@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-hr_workforce-16",
+  "process_code": "HR-J16",
+  "process_name": "Remote Work Hybrid Access & Security Policy Compliance Journey",
+  "domain": "Assurance",
+  "etom_l2": "Workforce Governance",
+  "etom_l3": "Hybrid Work Policy Audit",
+  "oda_component": "ODA Security (HR)",
+  "target_system": "Workday / Zscaler",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 205,
+    "records_processed": 2250,
+    "error_rate_pct": 0
+  }
+}

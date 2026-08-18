@@ -1,0 +1,12 @@
+{
+  "campaign_name": "GULF_COAST_HURRICANE_PREP_2026",
+  "generators_audited": 2500,
+  "work_orders_created": 180,
+  "services_performed": [
+    "OIL_CHANGE",
+    "STARTER_BATTERY_SWAP",
+    "LOAD_BANK_TEST"
+  ],
+  "readiness_score_pct": 100,
+  "status": "SITES_HURRICANE_READY"
+}

@@ -1,0 +1,10 @@
+{
+  "scanned_eu_tables_count": 850,
+  "allowed_regions": [
+    "europe-west1 (Belgium)",
+    "europe-west3 (Frankfurt)"
+  ],
+  "unauthorized_egress_detected": false,
+  "scc_agreements_validated": true,
+  "dpo_attestation_status": "VERIFIED_COMPLIANT"
+}

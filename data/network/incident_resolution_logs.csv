@@ -1,0 +1,51 @@
+log_id,alarm_id,action_timestamp,action_type,actor_system,remediation_details,restored_capacity_pct,execution_time_ms,verification_status,engineer_id
+LOG-00001,ALM-2026-00001,2026-07-27T02:49:13.000Z,POWER_BOOST,Cisco Crosswork,Executing dynamic traffic reroute to secondary fiber path.,99%,785ms,PENDING_VALIDATION,ENG-370
+LOG-00002,ALM-2026-00002,2026-07-25T17:32:06.000Z,CELL_RESET,Ericsson ENM Agent,Executing dynamic traffic reroute to secondary fiber path.,99%,477ms,VERIFIED_PASSED,ENG-794
+LOG-00003,ALM-2026-00003,2026-07-24T09:45:55.000Z,TRAFFIC_SHAPING,Ericsson ENM Agent,Executing dynamic traffic reroute to secondary fiber path.,95%,130ms,PENDING_VALIDATION,ENG-333
+LOG-00004,ALM-2026-00004,2026-07-24T06:49:46.000Z,CELL_RESET,Nokia NetAct AI Orchestrator,Executing dynamic traffic reroute to secondary fiber path.,96%,297ms,VERIFIED_PASSED,ENG-233
+LOG-00005,ALM-2026-00005,2026-07-28T02:05:07.000Z,POWER_BOOST,Auto-Healing Daemon,Executing dynamic traffic reroute to secondary fiber path.,95%,709ms,AUTO_CLOSED,ENG-732
+LOG-00006,ALM-2026-00006,2026-07-26T18:59:25.000Z,POWER_BOOST,Auto-Healing Daemon,Executing dynamic traffic reroute to secondary fiber path.,94%,145ms,PENDING_VALIDATION,ENG-189
+LOG-00007,ALM-2026-00007,2026-07-25T13:32:54.000Z,TRAFFIC_SHAPING,Cisco Crosswork,Executing dynamic traffic reroute to secondary fiber path.,94%,807ms,VERIFIED_PASSED,ENG-447
+LOG-00008,ALM-2026-00008,2026-07-25T01:35:05.000Z,POWER_BOOST,Auto-Healing Daemon,Executing dynamic traffic reroute to secondary fiber path.,97%,761ms,AUTO_CLOSED,ENG-762
+LOG-00009,ALM-2026-00009,2026-07-24T03:21:21.000Z,AUTO_REROUTE,Cisco Crosswork,Executing dynamic traffic reroute to secondary fiber path.,97%,403ms,VERIFIED_PASSED,ENG-733
+LOG-00010,ALM-2026-00010,2026-07-27T11:28:02.000Z,POWER_BOOST,Auto-Healing Daemon,Executing dynamic traffic reroute to secondary fiber path.,92%,331ms,AUTO_CLOSED,ENG-297
+LOG-00011,ALM-2026-00011,2026-07-27T04:51:10.000Z,TRAFFIC_SHAPING,Auto-Healing Daemon,Executing dynamic traffic reroute to secondary fiber path.,91%,566ms,VERIFIED_PASSED,ENG-242
+LOG-00012,ALM-2026-00012,2026-07-25T08:18:01.000Z,CELL_RESET,Ericsson ENM Agent,Executing dynamic traffic reroute to secondary fiber path.,94%,486ms,PENDING_VALIDATION,ENG-869
+LOG-00013,ALM-2026-00013,2026-07-24T18:21:29.000Z,CELL_RESET,Ericsson ENM Agent,Executing dynamic traffic reroute to secondary fiber path.,99%,434ms,VERIFIED_PASSED,ENG-812
+LOG-00014,ALM-2026-00014,2026-07-23T11:40:28.000Z,FAILOVER_TRIGGERED,Auto-Healing Daemon,Executing dynamic traffic reroute to secondary fiber path.,97%,374ms,VERIFIED_PASSED,ENG-951
+LOG-00015,ALM-2026-00015,2026-07-27T16:13:45.000Z,POWER_BOOST,Cisco Crosswork,Executing dynamic traffic reroute to secondary fiber path.,94%,410ms,PENDING_VALIDATION,ENG-599
+LOG-00016,ALM-2026-00016,2026-07-27T04:10:47.000Z,CELL_RESET,Cisco Crosswork,Executing dynamic traffic reroute to secondary fiber path.,92%,454ms,PENDING_VALIDATION,ENG-784
+LOG-00017,ALM-2026-00017,2026-07-25T17:15:27.000Z,TRAFFIC_SHAPING,Ericsson ENM Agent,Executing dynamic traffic reroute to secondary fiber path.,99%,461ms,AUTO_CLOSED,ENG-494
+LOG-00018,ALM-2026-00018,2026-07-24T19:58:15.000Z,AUTO_REROUTE,Auto-Healing Daemon,Executing dynamic traffic reroute to secondary fiber path.,96%,770ms,AUTO_CLOSED,ENG-356
+LOG-00019,ALM-2026-00019,2026-07-23T09:31:50.000Z,POWER_BOOST,Cisco Crosswork,Executing dynamic traffic reroute to secondary fiber path.,98%,658ms,VERIFIED_PASSED,ENG-453
+LOG-00020,ALM-2026-00020,2026-07-27T13:22:49.000Z,AUTO_REROUTE,Auto-Healing Daemon,Executing dynamic traffic reroute to secondary fiber path.,99%,312ms,AUTO_CLOSED,ENG-452
+LOG-00021,ALM-2026-00021,2026-07-26T22:29:24.000Z,FAILOVER_TRIGGERED,Nokia NetAct AI Orchestrator,Executing dynamic traffic reroute to secondary fiber path.,98%,397ms,VERIFIED_PASSED,ENG-978
+LOG-00022,ALM-2026-00022,2026-07-25T19:26:44.000Z,CELL_RESET,Cisco Crosswork,Executing dynamic traffic reroute to secondary fiber path.,95%,147ms,AUTO_CLOSED,ENG-617
+LOG-00023,ALM-2026-00023,2026-07-24T20:35:31.000Z,CELL_RESET,Nokia NetAct AI Orchestrator,Executing dynamic traffic reroute to secondary fiber path.,96%,772ms,AUTO_CLOSED,ENG-558
+LOG-00024,ALM-2026-00024,2026-07-23T10:21:50.000Z,POWER_BOOST,Nokia NetAct AI Orchestrator,Executing dynamic traffic reroute to secondary fiber path.,99%,646ms,PENDING_VALIDATION,ENG-705
+LOG-00025,ALM-2026-00025,2026-07-27T19:11:32.000Z,POWER_BOOST,Auto-Healing Daemon,Executing dynamic traffic reroute to secondary fiber path.,90%,688ms,AUTO_CLOSED,ENG-706
+LOG-00026,ALM-2026-00026,2026-07-27T07:19:00.000Z,TRAFFIC_SHAPING,Cisco Crosswork,Executing dynamic traffic reroute to secondary fiber path.,94%,635ms,AUTO_CLOSED,ENG-981
+LOG-00027,ALM-2026-00027,2026-07-26T02:34:15.000Z,FAILOVER_TRIGGERED,Ericsson ENM Agent,Executing dynamic traffic reroute to secondary fiber path.,96%,149ms,PENDING_VALIDATION,ENG-316
+LOG-00028,ALM-2026-00028,2026-07-24T14:22:35.000Z,POWER_BOOST,Nokia NetAct AI Orchestrator,Executing dynamic traffic reroute to secondary fiber path.,99%,132ms,PENDING_VALIDATION,ENG-105
+LOG-00029,ALM-2026-00029,2026-07-23T08:51:46.000Z,POWER_BOOST,Cisco Crosswork,Executing dynamic traffic reroute to secondary fiber path.,94%,694ms,PENDING_VALIDATION,ENG-347
+LOG-00030,ALM-2026-00030,2026-07-27T08:46:28.000Z,POWER_BOOST,Auto-Healing Daemon,Executing dynamic traffic reroute to secondary fiber path.,91%,670ms,VERIFIED_PASSED,ENG-827
+LOG-00031,ALM-2026-00031,2026-07-26T15:34:46.000Z,CELL_RESET,Auto-Healing Daemon,Executing dynamic traffic reroute to secondary fiber path.,91%,802ms,VERIFIED_PASSED,ENG-171
+LOG-00032,ALM-2026-00032,2026-07-25T10:11:11.000Z,POWER_BOOST,Cisco Crosswork,Executing dynamic traffic reroute to secondary fiber path.,95%,316ms,AUTO_CLOSED,ENG-573
+LOG-00033,ALM-2026-00033,2026-07-24T22:52:16.000Z,TRAFFIC_SHAPING,Auto-Healing Daemon,Executing dynamic traffic reroute to secondary fiber path.,95%,239ms,VERIFIED_PASSED,ENG-560
+LOG-00034,ALM-2026-00034,2026-07-23T17:23:50.000Z,CELL_RESET,Nokia NetAct AI Orchestrator,Executing dynamic traffic reroute to secondary fiber path.,100%,503ms,VERIFIED_PASSED,ENG-413
+LOG-00035,ALM-2026-00035,2026-07-27T12:13:53.000Z,POWER_BOOST,Auto-Healing Daemon,Executing dynamic traffic reroute to secondary fiber path.,100%,615ms,VERIFIED_PASSED,ENG-708
+LOG-00036,ALM-2026-00036,2026-07-26T20:12:25.000Z,TRAFFIC_SHAPING,Nokia NetAct AI Orchestrator,Executing dynamic traffic reroute to secondary fiber path.,94%,266ms,VERIFIED_PASSED,ENG-948
+LOG-00037,ALM-2026-00037,2026-07-26T02:26:38.000Z,TRAFFIC_SHAPING,Nokia NetAct AI Orchestrator,Executing dynamic traffic reroute to secondary fiber path.,99%,748ms,PENDING_VALIDATION,ENG-423
+LOG-00038,ALM-2026-00038,2026-07-24T16:15:39.000Z,AUTO_REROUTE,Auto-Healing Daemon,Executing dynamic traffic reroute to secondary fiber path.,90%,569ms,AUTO_CLOSED,ENG-255
+LOG-00039,ALM-2026-00039,2026-07-23T22:43:25.000Z,CELL_RESET,Cisco Crosswork,Executing dynamic traffic reroute to secondary fiber path.,98%,392ms,PENDING_VALIDATION,ENG-593
+LOG-00040,ALM-2026-00040,2026-07-27T23:07:31.000Z,AUTO_REROUTE,Cisco Crosswork,Executing dynamic traffic reroute to secondary fiber path.,92%,809ms,PENDING_VALIDATION,ENG-146
+LOG-00041,ALM-2026-00041,2026-07-26T21:45:15.000Z,TRAFFIC_SHAPING,Auto-Healing Daemon,Executing dynamic traffic reroute to secondary fiber path.,98%,432ms,PENDING_VALIDATION,ENG-155
+LOG-00042,ALM-2026-00042,2026-07-25T11:52:05.000Z,TRAFFIC_SHAPING,Nokia NetAct AI Orchestrator,Executing dynamic traffic reroute to secondary fiber path.,91%,787ms,VERIFIED_PASSED,ENG-218
+LOG-00043,ALM-2026-00043,2026-07-25T01:05:12.000Z,TRAFFIC_SHAPING,Ericsson ENM Agent,Executing dynamic traffic reroute to secondary fiber path.,96%,582ms,PENDING_VALIDATION,ENG-239
+LOG-00044,ALM-2026-00044,2026-07-23T08:09:53.000Z,AUTO_REROUTE,Auto-Healing Daemon,Executing dynamic traffic reroute to secondary fiber path.,92%,200ms,VERIFIED_PASSED,ENG-323
+LOG-00045,ALM-2026-00045,2026-07-28T04:44:13.000Z,AUTO_REROUTE,Auto-Healing Daemon,Executing dynamic traffic reroute to secondary fiber path.,93%,791ms,PENDING_VALIDATION,ENG-245
+LOG-00046,ALM-2026-00046,2026-07-27T07:01:30.000Z,TRAFFIC_SHAPING,Ericsson ENM Agent,Executing dynamic traffic reroute to secondary fiber path.,99%,324ms,VERIFIED_PASSED,ENG-517
+LOG-00047,ALM-2026-00047,2026-07-26T04:13:19.000Z,POWER_BOOST,Cisco Crosswork,Executing dynamic traffic reroute to secondary fiber path.,95%,315ms,PENDING_VALIDATION,ENG-298
+LOG-00048,ALM-2026-00048,2026-07-24T16:06:18.000Z,CELL_RESET,Auto-Healing Daemon,Executing dynamic traffic reroute to secondary fiber path.,100%,593ms,VERIFIED_PASSED,ENG-651
+LOG-00049,ALM-2026-00049,2026-07-24T00:15:13.000Z,TRAFFIC_SHAPING,Ericsson ENM Agent,Executing dynamic traffic reroute to secondary fiber path.,94%,230ms,VERIFIED_PASSED,ENG-180
+LOG-00050,ALM-2026-00050,2026-07-28T00:47:11.000Z,TRAFFIC_SHAPING,Nokia NetAct AI Orchestrator,Executing dynamic traffic reroute to secondary fiber path.,92%,427ms,AUTO_CLOSED,ENG-773

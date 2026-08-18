@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-regulatory-17",
+  "process_code": "REG-J17",
+  "process_name": "Accessibility Standards (ADA/Section 508) Audit Journey",
+  "domain": "Assurance",
+  "etom_l2": "Regulatory Compliance",
+  "etom_l3": "Digital Accessibility Audit",
+  "oda_component": "ODA Engagement (Accessibility)",
+  "target_system": "Deque axe DevTools / Siteimprove",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 217,
+    "records_processed": 2500,
+    "error_rate_pct": 0
+  }
+}

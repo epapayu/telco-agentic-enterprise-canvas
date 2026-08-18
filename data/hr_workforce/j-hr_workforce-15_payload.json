@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-hr_workforce-15",
+  "process_code": "HR-J15",
+  "process_name": "Enterprise Diversity & Inclusion Metrics Compliance Journey",
+  "domain": "Strategy & Commit",
+  "etom_l2": "Workforce Governance",
+  "etom_l3": "D&I Compliance Analytics",
+  "oda_component": "ODA Operations (Analytics)",
+  "target_system": "Visier People Analytics / Workday",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 193,
+    "records_processed": 2000,
+    "error_rate_pct": 0
+  }
+}

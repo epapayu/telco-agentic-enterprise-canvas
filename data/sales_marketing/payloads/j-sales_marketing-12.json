@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-sales_marketing-12",
+  "process_code": "SALES-J12",
+  "process_name": "Retail Store POS Inventory & Device Allocation Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Sales Management",
+  "etom_l3": "Retail Stock Allocation",
+  "oda_component": "ODA Core Commerce (Inventory)",
+  "target_system": "Salesforce Retail POS / SAP S/4HANA",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 157,
+    "records_processed": 1250,
+    "error_rate_pct": 0
+  }
+}

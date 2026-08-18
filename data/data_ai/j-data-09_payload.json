@@ -1,0 +1,8 @@
+{
+  "query_hash": "sql_9901823_abc",
+  "bytes_scanned_before_tb": 45.2,
+  "bytes_scanned_after_gb": 120,
+  "cost_savings_per_run_usd": 225,
+  "applied_optimization": "ADDED_DATE_PARTITION_AND_CLUSTER_KEY",
+  "status": "DBT_MODEL_UPDATED"
+}

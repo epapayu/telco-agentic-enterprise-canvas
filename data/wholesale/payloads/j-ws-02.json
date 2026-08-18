@@ -1,0 +1,8 @@
+{
+  "mvno_partner": "Mint Mobile",
+  "allocated_capacity_gbps": 20,
+  "dedicated_upf_instance": "UPF-MVNO-MINT-01",
+  "apn": "internet.mintmobile.com",
+  "wholesale_rate_per_mb_usd": 0.002,
+  "status": "MVNO_CORE_SLICED_ACTIVE"
+}

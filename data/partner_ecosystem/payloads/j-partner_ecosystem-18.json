@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-partner_ecosystem-18",
+  "process_code": "PARTNER-J18",
+  "process_name": "Internet of Things (IoT) Hardware Vendor Approval Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Partner Management",
+  "etom_l3": "Hardware Partner Certification",
+  "oda_component": "ODA Operations",
+  "target_system": "PTCRB Device Certification Gateway",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 229,
+    "records_processed": 2750,
+    "error_rate_pct": 0
+  }
+}

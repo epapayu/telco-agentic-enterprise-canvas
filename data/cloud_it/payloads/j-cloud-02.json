@@ -1,0 +1,8 @@
+{
+  "source_db": "ORACLE-BSS-ONPREM-01",
+  "target_db": "GOOGLE-CLOUD-SPANNER-GLOBAL",
+  "transactions_synced_per_sec": 4800,
+  "measured_replication_lag_ms": 18,
+  "rpo_target_seconds": 0,
+  "status": "REPLICATION_SYNCHRONIZED"
+}

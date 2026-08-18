@@ -1,0 +1,25 @@
+{
+  "tmf622_order_id": "ORD-2026-99018",
+  "customer_id": "CUST-881902",
+  "product_offering": {
+    "id": "OFFER-5G-ULTRA",
+    "name": "5G SA Unlimited Ultra"
+  },
+  "decomposed_tmf641_service_orders": [
+    {
+      "service_spec": "CFS_5G_DATA_BEARER",
+      "apn": "internet.telecom.com",
+      "priority": 1
+    },
+    {
+      "service_spec": "CFS_VONR_VOICE",
+      "qci": 1,
+      "priority": 2
+    }
+  ],
+  "tmf639_resources_reserved": {
+    "imsi": "310410998811223",
+    "ip_pool": "10.240.12.0/24"
+  },
+  "status": "ORDER_DECOMPOSED_SUCCESSFULLY"
+}

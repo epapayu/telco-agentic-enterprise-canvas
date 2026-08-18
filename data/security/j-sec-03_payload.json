@@ -1,0 +1,11 @@
+{
+  "token_jti": "jwt-9901823-abc",
+  "user_id": "ADMIN-USER-SMITH",
+  "breach_reason": "IMPOSSIBLE_TRAVEL_GEO_LOCATION",
+  "ip_locations": [
+    "198.51.100.1 (New York)",
+    "203.0.113.5 (Moscow)"
+  ],
+  "revocation_latency_ms": 45,
+  "account_status": "LOCKED_FIDO2_REQUIRED"
+}

@@ -1,0 +1,8 @@
+{
+  "audit_run_id": "AUDIT-2026-W30",
+  "total_resources_scanned": 150000,
+  "orphaned_ip_addresses_found": 420,
+  "orphaned_vlans_found": 35,
+  "estimated_reclaimed_value_usd": 48000,
+  "reclamation_status": "RESOURCES_RELEASED_TO_POOL"
+}

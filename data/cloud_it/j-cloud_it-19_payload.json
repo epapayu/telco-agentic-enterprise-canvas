@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-cloud_it-19",
+  "process_code": "CLOUD-J19",
+  "process_name": "Virtual Desktop Infrastructure (VDI) Auto-Scaling Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Resource Performance Management",
+  "etom_l3": "VDI Elastic Scaling",
+  "oda_component": "ODA Production (VDI)",
+  "target_system": "Citrix DaaS / Amazon WorkSpaces",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 241,
+    "records_processed": 3000,
+    "error_rate_pct": 0
+  }
+}

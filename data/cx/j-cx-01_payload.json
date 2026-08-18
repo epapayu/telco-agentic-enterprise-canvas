@@ -1,0 +1,14 @@
+{
+  "event_type": "OPTICAL_FIBER_CUT",
+  "olt_id": "OLT-04-NORTH",
+  "impacted_subscribers_count": 1420,
+  "estimated_resolution_hrs": 4,
+  "affected_postcodes": [
+    "94107",
+    "94108"
+  ],
+  "goodwill_compensation": {
+    "mobile_data_pass_gb": 50,
+    "billing_credit_usd": 10
+  }
+}

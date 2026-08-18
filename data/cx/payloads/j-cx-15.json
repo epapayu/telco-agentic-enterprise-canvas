@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-cx-15",
+  "process_code": "CX-J15",
+  "process_name": "Cross-Sell & Contract Renewal Concierge Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Customer Retention & Loyalty",
+  "etom_l3": "Contract Renewal Automation",
+  "oda_component": "ODA Core Commerce",
+  "target_system": "BigQuery Customer Data Platform",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 193,
+    "records_processed": 2000,
+    "error_rate_pct": 0
+  }
+}

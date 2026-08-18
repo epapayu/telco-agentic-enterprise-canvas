@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-product-17",
+  "process_code": "PROD-J17",
+  "process_name": "B2B Cloud Telephony Bundle Packaging Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Product Capability Delivery",
+  "etom_l3": "B2B UCaaS Packaging",
+  "oda_component": "ODA Core Commerce",
+  "target_system": "Metaswitch / AudioCodes Gateway",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 217,
+    "records_processed": 2500,
+    "error_rate_pct": 0
+  }
+}

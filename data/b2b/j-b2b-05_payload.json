@@ -1,0 +1,10 @@
+{
+  "ticket_id": "TICK-B2B-90182",
+  "client_name": "Global Retail Holdings",
+  "contracted_uptime_pct": 99.99,
+  "measured_uptime_pct": 99.52,
+  "unexcused_downtime_minutes": 142,
+  "penalty_clause": "15%_MONTHLY_MRC_CREDIT",
+  "calculated_credit_usd": 12400,
+  "status": "CREDIT_APPROVED_AND_POSTED"
+}

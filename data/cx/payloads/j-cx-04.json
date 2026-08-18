@@ -1,0 +1,18 @@
+{
+  "account_number": "ACCT-8849102",
+  "current_bill_usd": 125.4,
+  "previous_bill_usd": 85.4,
+  "variances": [
+    {
+      "category": "International Roaming Data",
+      "amount": 35,
+      "details": "500MB used in UK"
+    },
+    {
+      "category": "Third Party SMS Service",
+      "amount": 5,
+      "details": "Shortcode 44910 subscription"
+    }
+  ],
+  "ai_explanation": "Your bill increased by $40.00 primarily due to $35 in roaming charges from your trip to the UK and a $5 shortcode service."
+}

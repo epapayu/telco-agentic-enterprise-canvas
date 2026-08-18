@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-network-11",
+  "process_code": "NET-J11",
+  "process_name": "5G Open RAN RIC xApp Dynamic Beamforming Tuning Journey",
+  "domain": "Assurance",
+  "etom_l2": "Resource Performance Management",
+  "etom_l3": "RAN Optimization & xApp Control",
+  "oda_component": "ODA Production (RAN Controller)",
+  "target_system": "Nokia Near-RT RIC / VMware RIC",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 145,
+    "records_processed": 1000,
+    "error_rate_pct": 0
+  }
+}

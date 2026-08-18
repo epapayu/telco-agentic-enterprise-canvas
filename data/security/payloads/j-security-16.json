@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-security-16",
+  "process_code": "SEC-J16",
+  "process_name": "SIM Swapping Fraud Correlation & Real-Time Lock Journey",
+  "domain": "Assurance",
+  "etom_l2": "Security Management",
+  "etom_l3": "Anti-Fraud & Identity Protection",
+  "oda_component": "ODA Security (CAMARA API)",
+  "target_system": "TeleSign Fraud ID / GSMA Open Gateway",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 205,
+    "records_processed": 2250,
+    "error_rate_pct": 0
+  }
+}

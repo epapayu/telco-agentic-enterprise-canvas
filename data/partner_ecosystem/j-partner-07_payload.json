@@ -1,0 +1,8 @@
+{
+  "vendor_name": "Quectel Wireless Solutions",
+  "module_model": "Rx500Q-EM 5G RedCap",
+  "3gpp_standard": "Rel-17 5G RedCap",
+  "rf_spurious_emissions_result": "PASS",
+  "tac_assigned": "86901823",
+  "status": "DEVICE_OFFICIALLY_CERTIFIED"
+}

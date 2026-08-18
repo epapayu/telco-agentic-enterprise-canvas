@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-network-16",
+  "process_code": "NET-J16",
+  "process_name": "Private 5G Campus Network Slicing & QoS Guarantee Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Resource Provisioning",
+  "etom_l3": "Network Slice Lifecycle Management",
+  "oda_component": "ODA Production (Core Slicing)",
+  "target_system": "Ericsson 5G Core / Amdocs Service Orchestrator",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 205,
+    "records_processed": 2250,
+    "error_rate_pct": 0
+  }
+}

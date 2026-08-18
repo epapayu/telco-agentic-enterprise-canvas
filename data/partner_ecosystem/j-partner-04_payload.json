@@ -1,0 +1,8 @@
+{
+  "isv_name": "VisionAI Robotics Inc",
+  "app_name": "Smart Vision Traffic Control v2.1",
+  "sandbox_test_duration_hrs": 2,
+  "critical_cves_found": 0,
+  "ram_leak_detected": false,
+  "certification_status": "CERTIFIED_FOR_EDGE_APP_STORE"
+}

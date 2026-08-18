@@ -1,0 +1,10 @@
+{
+  "contractor_name": "Apex Tower Services LLC",
+  "work_order_id": "WO-GROUND-990182",
+  "photos_analyzed_count": 12,
+  "grounding_clamp_crimp_quality": "PASS_EXCELLENT",
+  "wire_gauge_verified": "2/0_AWG_COPPER",
+  "ai_confidence_score": 0.98,
+  "payment_approved_usd": 4500,
+  "status": "PAYMENT_APPROVED"
+}

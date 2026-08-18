@@ -1,0 +1,12 @@
+{
+  "hashtag_tracked": "#TelcoDown",
+  "mention_volume_per_min": 1450,
+  "sentiment_score": -0.84,
+  "pr_statement_approved": true,
+  "social_platforms_posted": [
+    "Twitter_X",
+    "Facebook",
+    "LinkedIn"
+  ],
+  "status": "CRISIS_RESPONSE_ACTIVE"
+}

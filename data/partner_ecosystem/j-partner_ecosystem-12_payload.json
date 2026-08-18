@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-partner_ecosystem-12",
+  "process_code": "PARTNER-J12",
+  "process_name": "5G Network API (CAMARA) Partner Billing & Settlement Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Partner Billing Management",
+  "etom_l3": "CAMARA API Monetization",
+  "oda_component": "ODA Core Commerce (Open API)",
+  "target_system": "Apigee Monetization / Amdocs Billing",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 157,
+    "records_processed": 1250,
+    "error_rate_pct": 0
+  }
+}

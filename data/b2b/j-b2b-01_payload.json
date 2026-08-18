@@ -1,0 +1,9 @@
+{
+  "enterprise_account": "BANK-GLOBAL-TRUST",
+  "sites_count": 50,
+  "primary_wan": "1Gbps Direct Fiber",
+  "secondary_wan": "5G Business Backup",
+  "sase_security_profile": "FINANCIAL_STRICT_ZERO_TRUST",
+  "ztp_activation_status": "50_NODES_ACTIVE",
+  "total_contract_value_usd": 1200000
+}

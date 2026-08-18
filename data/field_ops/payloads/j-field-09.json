@@ -1,0 +1,9 @@
+{
+  "survey_region": "Seattle_Metro_Area",
+  "drive_distance_km": 200,
+  "rsrp_samples_collected": 850000,
+  "avg_rsrp_dbm": -88.4,
+  "avg_5g_speed_mbps": 640.2,
+  "coverage_map_tiles_updated": 140,
+  "status": "PUBLIC_MAP_UPDATED"
+}

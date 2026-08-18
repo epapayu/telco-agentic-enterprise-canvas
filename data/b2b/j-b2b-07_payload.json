@@ -1,0 +1,9 @@
+{
+  "client_name": "City of San Jose Municipal Water",
+  "meters_provisioned": 100000,
+  "rat_type": "NB-IoT",
+  "edrx_timer_val": "81.92s",
+  "psm_timer_val": "310_hours",
+  "expected_battery_life_years": 15.2,
+  "scada_webhook_status": "ACTIVE"
+}

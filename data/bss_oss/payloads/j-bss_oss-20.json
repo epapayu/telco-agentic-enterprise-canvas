@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-bss_oss-20",
+  "process_code": "BSSOSS-J20",
+  "process_name": "Autonomous Dunning & Credit Hold Remediation Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Billing & Revenue Management",
+  "etom_l3": "Dunning & Collection Management",
+  "oda_component": "ODA Core Commerce",
+  "target_system": "CSG Ascendon Dunning Engine",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 253,
+    "records_processed": 3250,
+    "error_rate_pct": 0
+  }
+}

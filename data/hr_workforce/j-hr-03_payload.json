@@ -1,0 +1,14 @@
+{
+  "employee_id": "EMP-2026-90182",
+  "name": "Alice Johnson",
+  "role": "Senior AI Agent Developer",
+  "department": "Data & AI Platforms",
+  "accounts_provisioned": [
+    "Okta_SSO",
+    "Google_Workspace",
+    "Slack",
+    "GitHub_Enterprise"
+  ],
+  "setup_time_minutes": 8,
+  "status": "DAY1_ACCOUNTS_READY"
+}

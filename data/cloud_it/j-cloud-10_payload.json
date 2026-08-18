@@ -1,0 +1,8 @@
+{
+  "service_pair": "order-service -> inventory-service",
+  "previous_latency_ms": 15.2,
+  "optimized_latency_ms": 0.8,
+  "routing_policy": "ISTIO_LOCALITY_PRIORITIZED_SAME_ZONE",
+  "mtls_status": "STRICT_ENFORCED",
+  "status": "SERVICE_MESH_OPTIMIZED"
+}

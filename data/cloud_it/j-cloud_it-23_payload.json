@@ -1,0 +1,25 @@
+{
+  "rfp_id": "RFP-2026-CLOUD-DB-MIGRATE",
+  "procurement_title": "Core Telco Relational Database Cloud Migration & Modernization",
+  "proposals_received": 4,
+  "scoring_results": [
+    {
+      "vendor_name": "Google Cloud (AlloyDB / Spanner)",
+      "overall_score": 94.6,
+      "technical_fit_score": 96,
+      "security_compliance_score": 98,
+      "estimated_5yr_tco_usd": 14200000,
+      "ranking": 1
+    },
+    {
+      "vendor_name": "Vendor B (Legacy Cloud DB)",
+      "overall_score": 82.3,
+      "technical_fit_score": 81.5,
+      "security_compliance_score": 89,
+      "estimated_5yr_tco_usd": 19800000,
+      "ranking": 2
+    }
+  ],
+  "recommended_awardee": "Google Cloud",
+  "decision_status": "READY_FOR_CIO_FINAL_APPROVAL"
+}

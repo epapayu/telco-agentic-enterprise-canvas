@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-product-14",
+  "process_code": "PROD-J14",
+  "process_name": "Product Catalog EOL Sunset & Subscriber Migration Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Product Development & Management",
+  "etom_l3": "Catalog Sunset Management",
+  "oda_component": "ODA Core Commerce",
+  "target_system": "Netcracker Product Lifecycle Management",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 181,
+    "records_processed": 1750,
+    "error_rate_pct": 0
+  }
+}

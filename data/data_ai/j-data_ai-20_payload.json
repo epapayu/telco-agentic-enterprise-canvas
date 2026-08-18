@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-data_ai-20",
+  "process_code": "CDO-J20",
+  "process_name": "Network Performance KPI Aggregation & Executive Dashboarding Journey",
+  "domain": "Strategy & Commit",
+  "etom_l2": "Data Management",
+  "etom_l3": "Executive KPI Aggregation",
+  "oda_component": "ODA Intelligence (BI)",
+  "target_system": "Looker / BigQuery / Tableau",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 253,
+    "records_processed": 3250,
+    "error_rate_pct": 0
+  }
+}

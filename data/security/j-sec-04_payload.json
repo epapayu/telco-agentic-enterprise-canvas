@@ -1,0 +1,8 @@
+{
+  "fraud_cluster_id": "SIMBOX-NYC-8801",
+  "sims_deactivated_count": 50,
+  "detected_imei_tac": "35381910",
+  "bypass_revenue_saved_usd": 18400,
+  "ceir_blacklist_submitted": true,
+  "status": "SIMS_TERMINATED_AND_IMEI_BLOCKED"
+}

@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-network-18",
+  "process_code": "NET-J18",
+  "process_name": "Cell Tower Battery Backup & Disaster Power Failover Journey",
+  "domain": "Assurance",
+  "etom_l2": "Resource Trouble Management",
+  "etom_l3": "Power & Infrastructure Resilience",
+  "oda_component": "ODA Production (Infrastructure)",
+  "target_system": "Vertiv NetSure / Schneider EcoStruxure",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 229,
+    "records_processed": 2750,
+    "error_rate_pct": 0
+  }
+}

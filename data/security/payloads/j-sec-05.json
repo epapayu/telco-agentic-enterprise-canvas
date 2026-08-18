@@ -1,0 +1,8 @@
+{
+  "threat_name": "LockBit_3.0_Ransomware",
+  "infected_vm_id": "VM-BILLING-NODE-42",
+  "isolation_status": "VLAN_ISOLATED_MICROSEGMENTATION",
+  "containment_latency_sec": 18,
+  "rubrik_immutable_snapshot_restoring": true,
+  "status": "CONTAINED_RECOVERY_IN_PROGRESS"
+}

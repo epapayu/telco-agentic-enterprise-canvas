@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-sales_marketing-14",
+  "process_code": "SALES-J14",
+  "process_name": "Partner Channel Incentive & Commission Payout Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Sales Management",
+  "etom_l3": "Partner Incentive Management",
+  "oda_component": "ODA Core Commerce",
+  "target_system": "Spiff Incentive Compensation / Anaplan",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 181,
+    "records_processed": 1750,
+    "error_rate_pct": 0
+  }
+}

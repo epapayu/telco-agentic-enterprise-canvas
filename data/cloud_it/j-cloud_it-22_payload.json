@@ -1,0 +1,14 @@
+{
+  "application_design_id": "APP-DES-SUB-BILLING-V4",
+  "application_name": "Real-Time 5G Billing Ingestion Gateway",
+  "oda_component": "ODA Core Commerce (Billing & Revenue Management)",
+  "api_spec_type": "OPENAPI_3_1_TMF678",
+  "architecture_profile": {
+    "runtime": "Java 21 / Quarkus Native",
+    "service_mesh": "Google Cloud Anthos Service Mesh (Istio mTLS)",
+    "database": "Google Cloud Spanner (Multi-Region Active-Active)",
+    "target_p99_latency_ms": 12.5,
+    "target_tps": 45000
+  },
+  "arb_compliance_status": "APPROVED_LEVEL_4_ODA_COMPLIANT"
+}

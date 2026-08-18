@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-regulatory-14",
+  "process_code": "REG-J14",
+  "process_name": "GDPR / Privacy Right-To-Be-Forgotten Execution Journey",
+  "domain": "Assurance",
+  "etom_l2": "Data Privacy",
+  "etom_l3": "Right-To-Be-Forgotten Eradication",
+  "oda_component": "ODA Security (Privacy)",
+  "target_system": "OneTrust Privacy Platform / BigQuery",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 181,
+    "records_processed": 1750,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-bss_oss-13",
+  "process_code": "BSSOSS-J13",
+  "process_name": "Real-Time Bill Calculation & Usage Aggregation Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Billing & Revenue Management",
+  "etom_l3": "Invoice Calculation & Aggregation",
+  "oda_component": "ODA Core Commerce (Billing)",
+  "target_system": "Netcracker Billing & Revenue Management",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 169,
+    "records_processed": 1500,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-sales_marketing-11",
+  "process_code": "SALES-J11",
+  "process_name": "AI-Driven Contextual Next-Best-Action (NBA) Offer Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Sales Management",
+  "etom_l3": "Next-Best-Action Recommendation",
+  "oda_component": "ODA Intelligence (NBA Engine)",
+  "target_system": "Pega Customer Decision Hub / Vertex AI",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 145,
+    "records_processed": 1000,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-product-20",
+  "process_code": "PROD-J20",
+  "process_name": "Dynamic Roaming Pass Bundle Packaging Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Product Capability Delivery",
+  "etom_l3": "Roaming Bundle Definition",
+  "oda_component": "ODA Core Commerce",
+  "target_system": "Starhome Mach / Amdocs Product Catalog",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 253,
+    "records_processed": 3250,
+    "error_rate_pct": 0
+  }
+}

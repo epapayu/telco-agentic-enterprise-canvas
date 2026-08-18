@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-partner_ecosystem-15",
+  "process_code": "PARTNER-J15",
+  "process_name": "System Integrator Certification & Tier Badge Renewal Journey",
+  "domain": "Strategy & Commit",
+  "etom_l2": "Partner Management",
+  "etom_l3": "Partner Tiering & Certification",
+  "oda_component": "ODA Engagement",
+  "target_system": "Salesforce PRM / Workday",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 193,
+    "records_processed": 2000,
+    "error_rate_pct": 0
+  }
+}

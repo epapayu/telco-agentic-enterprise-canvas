@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-wholesale-16",
+  "process_code": "WS-J16",
+  "process_name": "Wholesale Fraudulent Traffic (IRSF) Blocking & SLA Protection Journey",
+  "domain": "Assurance",
+  "etom_l2": "Security Management",
+  "etom_l3": "IRSF Wholesale Fraud Blocking",
+  "oda_component": "ODA Security (IRSF)",
+  "target_system": "Araxxe International Fraud Shield",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 205,
+    "records_processed": 2250,
+    "error_rate_pct": 0
+  }
+}

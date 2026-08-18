@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-partner_ecosystem-17",
+  "process_code": "PARTNER-J17",
+  "process_name": "Partner Lead Referral & Deal Registration Tracking Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Partner Management",
+  "etom_l3": "Deal Registration Tracking",
+  "oda_component": "ODA Engagement",
+  "target_system": "Salesforce Partner Relationship Management",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 217,
+    "records_processed": 2500,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-b2b-16",
+  "process_code": "B2B-J16",
+  "process_name": "Corporate Fleet APN Provisioning & Data Cap Tuning Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Service Fulfilling",
+  "etom_l3": "Private APN Configuration",
+  "oda_component": "ODA Production (Packet Core)",
+  "target_system": "Ericsson Packet Core Controller",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 205,
+    "records_processed": 2250,
+    "error_rate_pct": 0
+  }
+}

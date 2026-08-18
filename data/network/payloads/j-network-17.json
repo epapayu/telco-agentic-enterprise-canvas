@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-network-17",
+  "process_code": "NET-J17",
+  "process_name": "Energy-Saving Radio Sleep Mode Scheduling Journey",
+  "domain": "Strategy & Commit",
+  "etom_l2": "Resource Performance Management",
+  "etom_l3": "Green Telco Energy Optimization",
+  "oda_component": "ODA Production (Energy Management)",
+  "target_system": "Nokia EdenNet SON",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 217,
+    "records_processed": 2500,
+    "error_rate_pct": 0
+  }
+}

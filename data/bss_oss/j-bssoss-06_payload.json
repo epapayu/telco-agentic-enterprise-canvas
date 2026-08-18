@@ -1,0 +1,9 @@
+{
+  "subscriber_msisdn": "+14155554490",
+  "current_usage_gb": 20,
+  "quota_limit_gb": 20,
+  "diameter_command": "RE_AUTH_REQUEST_QOS_CHANGE",
+  "new_max_bitrate_kbps": 128,
+  "qci_level": 9,
+  "status": "DATA_THROTTLE_ENFORCED"
+}

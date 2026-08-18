@@ -1,0 +1,8 @@
+{
+  "government_agency": "Metropolitan Police Department",
+  "authorized_lines_count": 1200,
+  "wps_priority_level": 1,
+  "allocation_retention_priority": 1,
+  "preemption_capability": "ENABLED",
+  "status": "WPS_PRIORITY_ACTIVE"
+}

@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-data_ai-12",
+  "process_code": "CDO-J12",
+  "process_name": "Enterprise Data Mesh Domain Governance & Lineage Journey",
+  "domain": "Strategy & Commit",
+  "etom_l2": "Data Management",
+  "etom_l3": "Data Lineage & Governance",
+  "oda_component": "ODA Intelligence (Data Catalog)",
+  "target_system": "Collibra Data Intelligence / Dataplex",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 157,
+    "records_processed": 1250,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "fault_type": "PHYSICAL_FIBER_CUT_EXCAVATION",
+  "otdr_distance_km": 4.2,
+  "gps_coordinates": "32.7767,-96.7970",
+  "strands_to_splice": 144,
+  "splice_loss_measured_db": 0.018,
+  "total_repair_time_min": 104,
+  "status": "FIBER_RESTORED_TICKET_CLOSED"
+}

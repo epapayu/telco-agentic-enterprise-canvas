@@ -1,0 +1,9 @@
+{
+  "account_id": "ENT-ACCT-990182",
+  "overdue_balance_usd": 48500,
+  "days_past_due": 75,
+  "dnb_paydex_score": 42,
+  "default_probability": 0.88,
+  "action_taken": "LEGAL_DEMAND_LETTER_ISSUED",
+  "service_state": "SOFT_SUSPENSION_ACTIVE"
+}

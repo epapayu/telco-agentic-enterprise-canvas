@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-security-19",
+  "process_code": "SEC-J19",
+  "process_name": "Third-Party Vendor Access Risk Assessment & Revocation Journey",
+  "domain": "Assurance",
+  "etom_l2": "Security Management",
+  "etom_l3": "Vendor Access Control",
+  "oda_component": "ODA Security (PAM)",
+  "target_system": "BeyondTrust PAM / Zscaler Private Access",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 241,
+    "records_processed": 3000,
+    "error_rate_pct": 0
+  }
+}

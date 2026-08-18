@@ -1,0 +1,11 @@
+{
+  "bundle_name": "Smart Factory Edge AI Bundle",
+  "monthly_mrc_usd": 1800,
+  "included_components": [
+    "1x NVIDIA A100 GPU MEC Node",
+    "100Mbps Ultra-Low Latency 5G Slice",
+    "24/7 Managed Edge Support"
+  ],
+  "contract_duration_months": 36,
+  "status": "QUOTE_READY_FOR_SIGNATURE"
+}

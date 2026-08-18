@@ -1,0 +1,19 @@
+{
+  "fault_id": "ALM-5G-9018",
+  "cell_id": "gNodeB-NYC-402-S1",
+  "anomaly": "SLEEPING_CELL_ZERO_TRAFFIC",
+  "neighbor_adjustments": [
+    {
+      "cell_id": "gNodeB-NYC-401-S3",
+      "tx_power_dbm_boost": 3,
+      "downtilt_deg_delta": -2
+    },
+    {
+      "cell_id": "gNodeB-NYC-403-S2",
+      "tx_power_dbm_boost": 2.5,
+      "downtilt_deg_delta": -1.5
+    }
+  ],
+  "ru_reboot_status": "REBOOT_INITIATED",
+  "estimated_recovery_seconds": 180
+}

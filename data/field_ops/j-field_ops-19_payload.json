@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-field_ops-19",
+  "process_code": "FIELD-J19",
+  "process_name": "Fiber Optic Splice Testing & OTDR Reflectometer Validation Journey",
+  "domain": "Assurance",
+  "etom_l2": "Resource Provisioning",
+  "etom_l3": "OTDR Fiber Testing Validation",
+  "oda_component": "ODA Operations (OSP)",
+  "target_system": "EXFO FastReporter / Viavi Solutions",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 241,
+    "records_processed": 3000,
+    "error_rate_pct": 0
+  }
+}

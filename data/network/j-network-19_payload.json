@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-network-19",
+  "process_code": "NET-J19",
+  "process_name": "Autonomous Microwave Line-of-Sight Alignment Audit Journey",
+  "domain": "Assurance",
+  "etom_l2": "Resource Performance Management",
+  "etom_l3": "Microwave Link Maintenance",
+  "oda_component": "ODA Production (Microwave)",
+  "target_system": "SIAE Microelettronica NMS",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 241,
+    "records_processed": 3000,
+    "error_rate_pct": 0
+  }
+}

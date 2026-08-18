@@ -1,0 +1,9 @@
+{
+  "degraded_partner": "PayPal Holdings Inc",
+  "measured_latency_ms": 4200,
+  "threshold_latency_ms": 1000,
+  "failover_target_partner": "Stripe Inc",
+  "traffic_shifted_pct": 50,
+  "checkout_error_rate_impact_pct": 0,
+  "status": "PAYMENT_ROUTING_FAILOVER_ACTIVE"
+}

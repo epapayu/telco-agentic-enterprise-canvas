@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-wholesale-18",
+  "process_code": "WS-J18",
+  "process_name": "Dark Fiber Indefeasible Right of Use (IRU) Contract Audit Journey",
+  "domain": "Strategy & Commit",
+  "etom_l2": "Contract Management",
+  "etom_l3": "IRU Contract Audit",
+  "oda_component": "ODA Operations (Contracts)",
+  "target_system": "Oracle Contract Lifecycle / SAP",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 229,
+    "records_processed": 2750,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "enterprise_id": "ENT-FINANCE-CORP",
+  "apn_name": "apn.corp-finance.telecom.com",
+  "allocated_subnet": "10.192.0.0/20",
+  "static_ip_range": "10.192.0.10 - 10.192.1.250",
+  "ipsec_gateway_ip": "198.51.100.45",
+  "devices_provisioned": 500,
+  "status": "APN_LIVE_AND_ROUTING"
+}

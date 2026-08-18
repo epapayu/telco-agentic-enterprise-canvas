@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-wholesale-19",
+  "process_code": "WS-J19",
+  "process_name": "Wholesale Customer Portal Billing & Invoice Reconciliation Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Billing & Revenue Management",
+  "etom_l3": "Wholesale Customer Invoicing",
+  "oda_component": "ODA Core Commerce",
+  "target_system": "CSG Ascendon Wholesale Billing",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 241,
+    "records_processed": 3000,
+    "error_rate_pct": 0
+  }
+}

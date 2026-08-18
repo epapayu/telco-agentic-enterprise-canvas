@@ -1,0 +1,8 @@
+{
+  "stipend_type": "HOME_INTERNET_REMOTE_WORK",
+  "eligible_employees": 8000,
+  "stipend_amount_per_employee_usd": 75,
+  "total_payout_usd": 600000,
+  "tax_status": "NON_TAXABLE_REIMBURSEMENT",
+  "status": "ADDED_TO_MONTHLY_PAYROLL"
+}

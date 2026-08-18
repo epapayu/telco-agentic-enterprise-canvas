@@ -1,0 +1,9 @@
+{
+  "reporting_year": 2025,
+  "scope_1_direct_mtco2e": 42000,
+  "scope_2_indirect_mtco2e": 184000,
+  "scope_3_supply_chain_mtco2e": 310000,
+  "renewable_energy_share_pct": 64.5,
+  "sec_edgar_filing_id": "SEC-ESG-2026-9018",
+  "compliance_status": "AUDITED_AND_FILED"
+}

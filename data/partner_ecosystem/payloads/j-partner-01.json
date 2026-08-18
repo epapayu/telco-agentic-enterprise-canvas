@@ -1,0 +1,11 @@
+{
+  "developer_id": "DEV-PAYSAFE-FINTECH-01",
+  "assigned_apis": [
+    "GSMA_CAMARA_SIM_SWAP_V1",
+    "GSMA_CAMARA_LOCATION_V1"
+  ],
+  "sandbox_quota_calls_monthly": 10000,
+  "oauth_client_id": "client_9901823_prod",
+  "onboarding_duration_minutes": 11,
+  "status": "KEYS_ISSUED_ACTIVE"
+}

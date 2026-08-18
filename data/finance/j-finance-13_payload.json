@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-finance-13",
+  "process_code": "FIN-J13",
+  "process_name": "Subscriber Debt Collection & Payment Plan Restructuring Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Financial Operations",
+  "etom_l3": "Debt Collection & Payment Restructuring",
+  "oda_component": "ODA Core Commerce",
+  "target_system": "SAP S/4HANA Finance / HighRadius",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 169,
+    "records_processed": 1500,
+    "error_rate_pct": 0
+  }
+}

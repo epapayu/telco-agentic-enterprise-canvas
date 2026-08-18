@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-finance-20",
+  "process_code": "FIN-J20",
+  "process_name": "International Carrier Accounting & Currency Swap Journey",
+  "domain": "Strategy & Commit",
+  "etom_l2": "CapEx/OpEx Planning",
+  "etom_l3": "Forex Hedging & Treasury",
+  "oda_component": "ODA Operations (Treasury)",
+  "target_system": "Kyriba Treasury Management",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 253,
+    "records_processed": 3250,
+    "error_rate_pct": 0
+  }
+}

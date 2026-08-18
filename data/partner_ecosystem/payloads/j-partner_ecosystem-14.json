@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-partner_ecosystem-14",
+  "process_code": "PARTNER-J14",
+  "process_name": "Content Provider DRM & Revenue Share Settlement Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Partner Billing Management",
+  "etom_l3": "Content Royalty Settlement",
+  "oda_component": "ODA Core Commerce",
+  "target_system": "CSG Ascendon / Amdocs",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 181,
+    "records_processed": 1750,
+    "error_rate_pct": 0
+  }
+}

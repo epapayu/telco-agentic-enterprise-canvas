@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-bss_oss-19",
+  "process_code": "BSSOSS-J19",
+  "process_name": "Service Inventory (TMF638) Topology Reconciliation Journey",
+  "domain": "Assurance",
+  "etom_l2": "Telecom Asset Inventory",
+  "etom_l3": "TMF638 Inventory Reconciliation",
+  "oda_component": "ODA Production (Service Inventory)",
+  "target_system": "Amdocs Master Inventory / Netcracker Inventory",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 241,
+    "records_processed": 3000,
+    "error_rate_pct": 0
+  }
+}

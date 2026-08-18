@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-network-14",
+  "process_code": "NET-J14",
+  "process_name": "Zero-Touch Small Cell Densification & Commissioning Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Resource Provisioning",
+  "etom_l3": "Auto-Commissioning & Plug-and-Play",
+  "oda_component": "ODA Production (RAN)",
+  "target_system": "Ericsson ENM / Airspan Netspan",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 181,
+    "records_processed": 1750,
+    "error_rate_pct": 0
+  }
+}

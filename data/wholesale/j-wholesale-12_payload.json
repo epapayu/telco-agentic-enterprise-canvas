@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-wholesale-12",
+  "process_code": "WS-J12",
+  "process_name": "Subsea Cable Capacity Lease & Bandwidth Allocation Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Resource Provisioning",
+  "etom_l3": "Subsea Optical Spectrum Lease",
+  "oda_component": "ODA Production (Subsea Core)",
+  "target_system": "Ciena Subsea Assistant / SubCom",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 157,
+    "records_processed": 1250,
+    "error_rate_pct": 0
+  }
+}

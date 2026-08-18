@@ -1,0 +1,8 @@
+{
+  "execution_time": "01:00:00Z",
+  "sites_activated_sleep": 420,
+  "power_reduction_kw": 1840.5,
+  "est_co2_saved_kg": 820,
+  "wake_on_traffic_threshold_pct": 25,
+  "status": "DEEP_SLEEP_ACTIVE"
+}

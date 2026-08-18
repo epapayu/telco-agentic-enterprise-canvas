@@ -1,0 +1,12 @@
+{
+  "employee_name": "Bob Martinez",
+  "review_period": "2025 Annual Review",
+  "peer_reviews_count": 6,
+  "ai_synthesized_strengths": [
+    "Cross-functional leadership",
+    "Deep 5G SA expertise"
+  ],
+  "growth_area": "Delegation on large projects",
+  "manager_time_saved_minutes": 45,
+  "status": "REVIEW_SUBMITTED_FOR_MANAGER_APPROVAL"
+}

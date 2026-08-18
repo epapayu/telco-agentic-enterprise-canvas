@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-cx-14",
+  "process_code": "CX-J14",
+  "process_name": "Real-Time Customer Sentiment & Escalation Prevention Journey",
+  "domain": "Assurance",
+  "etom_l2": "Customer Quality of Service",
+  "etom_l3": "Sentiment Analysis & Coaching",
+  "oda_component": "ODA Intelligence (Customer Analytics)",
+  "target_system": "Google Cloud Contact Center AI (CCAI)",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 181,
+    "records_processed": 1750,
+    "error_rate_pct": 0
+  }
+}

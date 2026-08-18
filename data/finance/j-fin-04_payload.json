@@ -1,0 +1,10 @@
+{
+  "requisition_id": "REQ-5G-2026-9018",
+  "vendor": "Ericsson Inc",
+  "item_description": "200x 32T32R Massive MIMO 5G Radios",
+  "total_capex_usd": 5200000,
+  "regional_budget_remaining_usd": 14800000,
+  "vendor_sla_rating_pct": 98.4,
+  "cfo_approval_status": "APPROVED_EXECUTIVE_SIGNED",
+  "edi_po_dispatched": true
+}

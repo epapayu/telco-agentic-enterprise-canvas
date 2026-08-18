@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-security-17",
+  "process_code": "SEC-J17",
+  "process_name": "Cloud Infrastructure Security Posture Management (CSPM) Journey",
+  "domain": "Assurance",
+  "etom_l2": "Security Management",
+  "etom_l3": "CSPM Compliance Enforcer",
+  "oda_component": "ODA Security (Cloud Guard)",
+  "target_system": "Wiz.io / Palo Alto Prisma Cloud",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 217,
+    "records_processed": 2500,
+    "error_rate_pct": 0
+  }
+}

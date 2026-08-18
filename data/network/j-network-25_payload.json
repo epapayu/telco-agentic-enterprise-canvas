@@ -1,0 +1,12 @@
+{
+  "dwdm_link_id": "DWDM-METRO-ORD-MDW-800G",
+  "fiber_type": "Corning SMF-28e Ultra",
+  "span_length_km": 48.6,
+  "current_wavelength_occupancy_pct": 82.5,
+  "active_channels_c_band": 76,
+  "max_channels": 96,
+  "coherent_modulation": "800G_64QAM_PROBABILISTIC_CONSTELLATION",
+  "optical_snr_margin_db": 4.2,
+  "projected_exhaust_date": "2026-11-15",
+  "recommended_action": "LIGHT_ADDITIONAL_100GHZ_CHANNELS_77_THRU_80"
+}

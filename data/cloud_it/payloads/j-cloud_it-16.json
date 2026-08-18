@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-cloud_it-16",
+  "process_code": "CLOUD-J16",
+  "process_name": "Cloud Storage Encryption Key Rotation & Compliance Journey",
+  "domain": "Assurance",
+  "etom_l2": "Resource Provisioning",
+  "etom_l3": "Cryptographic Key Management",
+  "oda_component": "ODA Security (KMS)",
+  "target_system": "Google Cloud KMS / HashiCorp Vault",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 205,
+    "records_processed": 2250,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,51 @@
+order_id,customer_id,order_type,order_date,priority,total_amount_usd,order_status,sales_channel,account_manager,payment_terms
+ORD-2026-00001,CUST-ENT-9120,New Provisioning,2026-07-27T03:46:46.000Z,P4-Low,$825.99,COMPLETED,API Partner Gateway,Marcus Vance,Net 30
+ORD-2026-00002,CUST-ENT-7691,Tariff Upgrade,2026-07-25T09:34:43.000Z,P1-Critical,$531.99,PENDING_PROVISIONING,Retail Store POS,Sarah Jenkins,Prepaid Balance
+ORD-2026-00003,CUST-GOV-6250,New Provisioning,2026-07-24T08:49:00.000Z,P2-High,$536.99,IN_PROGRESS,Self-Service Portal,Elena Rostova,Prepaid Balance
+ORD-2026-00004,CUST-ENT-8081,New Provisioning,2026-07-23T13:27:01.000Z,P4-Low,$189.99,SUBMITTED,Enterprise Sales,Marcus Vance,Net 60
+ORD-2026-00005,CUST-ENT-2259,Disconnection,2026-07-23T06:30:43.000Z,P2-High,$246.99,COMPLETED,Retail Store POS,Sarah Jenkins,Immediate AutoPay
+ORD-2026-00006,CUST-GOV-9438,New Provisioning,2026-07-21T17:00:20.000Z,P4-Low,$872.99,SUBMITTED,Retail Store POS,Sarah Jenkins,Net 30
+ORD-2026-00007,CUST-GOV-7195,New Provisioning,2026-07-21T05:57:23.000Z,P2-High,$274.99,SUBMITTED,Retail Store POS,Elena Rostova,Prepaid Balance
+ORD-2026-00008,CUST-ENT-1260,eSIM Swap,2026-07-19T08:55:52.000Z,P4-Low,$243.99,PENDING_PROVISIONING,Enterprise Sales,Elena Rostova,Prepaid Balance
+ORD-2026-00009,CUST-GOV-3352,New Provisioning,2026-07-18T13:23:39.000Z,P4-Low,$758.99,SUBMITTED,Retail Store POS,Elena Rostova,Net 30
+ORD-2026-00010,CUST-ENT-8885,Tariff Upgrade,2026-07-28T07:21:32.000Z,P4-Low,$285.99,COMPLETED,Self-Service Portal,Alex Rivera,Net 30
+ORD-2026-00011,CUST-SUB-3858,Tariff Upgrade,2026-07-26T13:27:28.000Z,P2-High,$1199.99,PENDING_PROVISIONING,API Partner Gateway,Sarah Jenkins,Immediate AutoPay
+ORD-2026-00012,CUST-GOV-4639,Tariff Upgrade,2026-07-25T10:17:33.000Z,P3-Standard,$825.99,DISPATCHED,Enterprise Sales,Alex Rivera,Net 60
+ORD-2026-00013,CUST-GOV-1346,Tariff Upgrade,2026-07-25T07:11:36.000Z,P3-Standard,$825.99,SUBMITTED,Retail Store POS,Marcus Vance,Prepaid Balance
+ORD-2026-00014,CUST-SUB-5009,Tariff Upgrade,2026-07-23T13:53:24.000Z,P4-Low,$199.99,SUBMITTED,API Partner Gateway,Alex Rivera,Prepaid Balance
+ORD-2026-00015,CUST-GOV-9892,Tariff Upgrade,2026-07-23T07:30:03.000Z,P4-Low,$386.99,PENDING_PROVISIONING,API Partner Gateway,Elena Rostova,Prepaid Balance
+ORD-2026-00016,CUST-ENT-9156,Modification,2026-07-21T08:13:01.000Z,P1-Critical,$909.99,DISPATCHED,Retail Store POS,Alex Rivera,Prepaid Balance
+ORD-2026-00017,CUST-GOV-9695,Tariff Upgrade,2026-07-21T06:36:51.000Z,P1-Critical,$486.99,COMPLETED,API Partner Gateway,Alex Rivera,Immediate AutoPay
+ORD-2026-00018,CUST-ENT-3368,Modification,2026-07-19T22:06:26.000Z,P3-Standard,$1149.99,IN_PROGRESS,API Partner Gateway,Sarah Jenkins,Prepaid Balance
+ORD-2026-00019,CUST-SUB-2187,Modification,2026-07-18T20:14:36.000Z,P3-Standard,$1094.99,COMPLETED,API Partner Gateway,Alex Rivera,Prepaid Balance
+ORD-2026-00020,CUST-ENT-6254,Tariff Upgrade,2026-07-27T18:44:42.000Z,P1-Critical,$569.99,DISPATCHED,Self-Service Portal,Elena Rostova,Net 30
+ORD-2026-00021,CUST-SUB-7526,eSIM Swap,2026-07-26T19:00:23.000Z,P4-Low,$222.99,PENDING_PROVISIONING,Retail Store POS,Sarah Jenkins,Immediate AutoPay
+ORD-2026-00022,CUST-GOV-5783,Disconnection,2026-07-25T13:36:09.000Z,P2-High,$585.99,IN_PROGRESS,Self-Service Portal,Elena Rostova,Net 30
+ORD-2026-00023,CUST-ENT-9693,New Provisioning,2026-07-25T07:46:35.000Z,P2-High,$439.99,COMPLETED,Enterprise Sales,Alex Rivera,Net 30
+ORD-2026-00024,CUST-GOV-1474,Modification,2026-07-23T12:21:09.000Z,P4-Low,$542.99,DISPATCHED,Retail Store POS,Alex Rivera,Immediate AutoPay
+ORD-2026-00025,CUST-SUB-9617,Disconnection,2026-07-23T03:33:55.000Z,P4-Low,$1053.99,IN_PROGRESS,Self-Service Portal,Elena Rostova,Immediate AutoPay
+ORD-2026-00026,CUST-GOV-7333,Tariff Upgrade,2026-07-21T08:22:52.000Z,P3-Standard,$540.99,IN_PROGRESS,Enterprise Sales,Sarah Jenkins,Immediate AutoPay
+ORD-2026-00027,CUST-SUB-7057,eSIM Swap,2026-07-20T16:34:31.000Z,P2-High,$179.99,PENDING_PROVISIONING,Self-Service Portal,David Kim,Net 60
+ORD-2026-00028,CUST-ENT-8352,Modification,2026-07-19T09:31:50.000Z,P1-Critical,$152.99,DISPATCHED,Retail Store POS,Alex Rivera,Prepaid Balance
+ORD-2026-00029,CUST-SUB-4186,Modification,2026-07-18T13:02:07.000Z,P2-High,$87.99,DISPATCHED,Retail Store POS,Sarah Jenkins,Prepaid Balance
+ORD-2026-00030,CUST-SUB-9659,Modification,2026-07-27T09:41:20.000Z,P4-Low,$972.99,SUBMITTED,API Partner Gateway,Alex Rivera,Net 60
+ORD-2026-00031,CUST-ENT-9068,Tariff Upgrade,2026-07-27T00:27:16.000Z,P1-Critical,$287.99,SUBMITTED,API Partner Gateway,David Kim,Immediate AutoPay
+ORD-2026-00032,CUST-ENT-4634,Disconnection,2026-07-26T06:51:43.000Z,P4-Low,$472.99,IN_PROGRESS,API Partner Gateway,David Kim,Prepaid Balance
+ORD-2026-00033,CUST-ENT-1500,eSIM Swap,2026-07-24T09:54:48.000Z,P4-Low,$1131.99,PENDING_PROVISIONING,Retail Store POS,Alex Rivera,Prepaid Balance
+ORD-2026-00034,CUST-GOV-5586,Modification,2026-07-23T19:20:25.000Z,P2-High,$670.99,SUBMITTED,Enterprise Sales,David Kim,Net 60
+ORD-2026-00035,CUST-ENT-5915,New Provisioning,2026-07-22T08:01:10.000Z,P4-Low,$665.99,PENDING_PROVISIONING,Enterprise Sales,Sarah Jenkins,Net 30
+ORD-2026-00036,CUST-GOV-3802,Disconnection,2026-07-21T21:35:58.000Z,P2-High,$83.99,IN_PROGRESS,API Partner Gateway,Alex Rivera,Immediate AutoPay
+ORD-2026-00037,CUST-ENT-4287,Disconnection,2026-07-21T05:09:09.000Z,P2-High,$1170.99,SUBMITTED,API Partner Gateway,Marcus Vance,Net 60
+ORD-2026-00038,CUST-SUB-7055,Tariff Upgrade,2026-07-20T03:32:47.000Z,P4-Low,$1103.99,IN_PROGRESS,Self-Service Portal,David Kim,Net 60
+ORD-2026-00039,CUST-ENT-9263,Tariff Upgrade,2026-07-18T20:37:16.000Z,P2-High,$627.99,PENDING_PROVISIONING,Retail Store POS,Sarah Jenkins,Immediate AutoPay
+ORD-2026-00040,CUST-GOV-7907,Modification,2026-07-27T14:44:43.000Z,P4-Low,$690.99,SUBMITTED,API Partner Gateway,Alex Rivera,Net 60
+ORD-2026-00041,CUST-SUB-7962,Modification,2026-07-26T15:21:48.000Z,P4-Low,$1120.99,PENDING_PROVISIONING,Retail Store POS,Alex Rivera,Immediate AutoPay
+ORD-2026-00042,CUST-GOV-8362,New Provisioning,2026-07-26T01:14:39.000Z,P3-Standard,$558.99,COMPLETED,Enterprise Sales,Sarah Jenkins,Prepaid Balance
+ORD-2026-00043,CUST-GOV-2138,Disconnection,2026-07-24T16:48:24.000Z,P4-Low,$751.99,IN_PROGRESS,Enterprise Sales,Alex Rivera,Net 60
+ORD-2026-00044,CUST-SUB-3726,eSIM Swap,2026-07-24T04:37:40.000Z,P2-High,$718.99,COMPLETED,API Partner Gateway,Elena Rostova,Net 30
+ORD-2026-00045,CUST-SUB-3677,Modification,2026-07-23T06:31:10.000Z,P2-High,$515.99,COMPLETED,Retail Store POS,Elena Rostova,Net 60
+ORD-2026-00046,CUST-ENT-1722,Disconnection,2026-07-21T14:55:23.000Z,P4-Low,$443.99,SUBMITTED,Enterprise Sales,Marcus Vance,Prepaid Balance
+ORD-2026-00047,CUST-ENT-8619,New Provisioning,2026-07-20T23:16:32.000Z,P3-Standard,$200.99,PENDING_PROVISIONING,API Partner Gateway,Sarah Jenkins,Net 60
+ORD-2026-00048,CUST-ENT-2221,Disconnection,2026-07-19T10:58:48.000Z,P3-Standard,$1071.99,COMPLETED,API Partner Gateway,Alex Rivera,Prepaid Balance
+ORD-2026-00049,CUST-ENT-2163,Disconnection,2026-07-18T16:09:31.000Z,P4-Low,$341.99,SUBMITTED,API Partner Gateway,David Kim,Net 60
+ORD-2026-00050,CUST-SUB-9133,Tariff Upgrade,2026-07-27T19:57:17.000Z,P3-Standard,$711.99,PENDING_PROVISIONING,Retail Store POS,Elena Rostova,Prepaid Balance

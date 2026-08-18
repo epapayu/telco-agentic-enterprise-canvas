@@ -1,0 +1,9 @@
+{
+  "tier_name": "FTTH Ultra 2.5Gbps Symmetrical",
+  "downlink_mbps": 2500,
+  "uplink_mbps": 2500,
+  "included_hardware": "Wi-Fi 7 Tri-Band Mesh Gateway",
+  "monthly_price_usd": 95,
+  "serviceable_homes_count": 50000,
+  "status": "COMMERCIALLY_AVAILABLE"
+}

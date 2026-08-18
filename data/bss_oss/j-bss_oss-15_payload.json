@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-bss_oss-15",
+  "process_code": "BSSOSS-J15",
+  "process_name": "Multi-Tenant Partner Revenue Sharing & Settlement Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Billing & Revenue Management",
+  "etom_l3": "Partner Settlement & Revenue Sharing",
+  "oda_component": "ODA Core Commerce (Partner Billing)",
+  "target_system": "CSG Systems Revenue Management",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 193,
+    "records_processed": 2000,
+    "error_rate_pct": 0
+  }
+}

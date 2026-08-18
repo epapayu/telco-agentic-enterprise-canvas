@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-product-11",
+  "process_code": "PROD-J11",
+  "process_name": "5G Fixed Wireless Access (FWA) Tiered Plan Rollout Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Product Capability Delivery",
+  "etom_l3": "FWA Tariff Definition",
+  "oda_component": "ODA Core Commerce (Product Catalog)",
+  "target_system": "Amdocs Product Catalog / Sigma Catalog",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 145,
+    "records_processed": 1000,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-regulatory-20",
+  "process_code": "REG-J20",
+  "process_name": "Regulatory Tariff Filing & Price Ceiling Approval Journey",
+  "domain": "Strategy & Commit",
+  "etom_l2": "Regulatory Compliance",
+  "etom_l3": "Tariff Filing & Approval",
+  "oda_component": "ODA Operations",
+  "target_system": "Regulatory Commission Portal",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 253,
+    "records_processed": 3250,
+    "error_rate_pct": 0
+  }
+}

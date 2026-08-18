@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-network-20",
+  "process_code": "NET-J20",
+  "process_name": "Network Function Virtualization (CNF) Auto-Scaling Journey",
+  "domain": "Assurance",
+  "etom_l2": "Resource Performance Management",
+  "etom_l3": "CNF Elastic Scaling",
+  "oda_component": "ODA Production (Cloud-Native Core)",
+  "target_system": "Google Cloud Anthos Telecom / Red Hat OpenShift",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 253,
+    "records_processed": 3250,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-partner_ecosystem-20",
+  "process_code": "PARTNER-J20",
+  "process_name": "Global Carrier Alliance Partnership Management Journey",
+  "domain": "Strategy & Commit",
+  "etom_l2": "Partner Management",
+  "etom_l3": "Carrier Alliance Governance",
+  "oda_component": "ODA Operations",
+  "target_system": "Conexus / Bridge Alliance Portal",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 253,
+    "records_processed": 3250,
+    "error_rate_pct": 0
+  }
+}

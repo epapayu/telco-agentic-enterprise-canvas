@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-wholesale-17",
+  "process_code": "WS-J17",
+  "process_name": "Cross-Border IPX Peering Session Provisioning Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Resource Provisioning",
+  "etom_l3": "IPX BGP Peering Provisioning",
+  "oda_component": "ODA Production (IPX Core)",
+  "target_system": "BICS IPX Platform / iBasis",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 217,
+    "records_processed": 2500,
+    "error_rate_pct": 0
+  }
+}

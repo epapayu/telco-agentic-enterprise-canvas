@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-finance-17",
+  "process_code": "FIN-J17",
+  "process_name": "Credit Card Payment Gateway Tokenization & PCI Audit Journey",
+  "domain": "Assurance",
+  "etom_l2": "Financial Operations",
+  "etom_l3": "PCI Tokenization Audit",
+  "oda_component": "ODA Security (Payments)",
+  "target_system": "CyberSource / Stripe Payments",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 217,
+    "records_processed": 2500,
+    "error_rate_pct": 0
+  }
+}

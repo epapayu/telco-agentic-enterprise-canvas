@@ -1,0 +1,22 @@
+{
+  "budget_cycle": "FY2026-Q3",
+  "total_annual_it_budget_usd": 125000000,
+  "current_quarter_allocated_usd": 31250000,
+  "current_quarter_actual_spend_usd": 28940000,
+  "net_variance_savings_usd": 2310000,
+  "department_breakdowns": [
+    {
+      "department": "Digital CX & Channels",
+      "allocated_usd": 8500000,
+      "actual_usd": 7900000,
+      "status": "UNDER_BUDGET_OPTIMIZED"
+    },
+    {
+      "department": "BSS/OSS Core Operations",
+      "allocated_usd": 14200000,
+      "actual_usd": 13650000,
+      "status": "UNDER_BUDGET_OPTIMIZED"
+    }
+  ],
+  "finops_maturity_level": "CRAWL_WALK_RUN (RUN_STAGE_CERTIFIED)"
+}

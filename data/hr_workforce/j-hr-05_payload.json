@@ -1,0 +1,7 @@
+{
+  "payroll_period": "2026-W30-CONTRACTOR",
+  "contractors_paid_count": 485,
+  "total_disbursement_usd": 340000,
+  "flagged_timesheets_quarantined": 15,
+  "payout_status": "DIRECT_DEPOSIT_EXECUTED"
+}

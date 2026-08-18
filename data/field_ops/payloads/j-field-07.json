@@ -1,0 +1,8 @@
+{
+  "hurricane_name": "HURRICANE_MAJOR_2026",
+  "sites_hardened_count": 400,
+  "fuel_tanks_topped_off_gallons": 28000,
+  "guy_wire_tensions_checked": true,
+  "crews_dispatched_count": 50,
+  "status": "HARDENING_COMPLETE_SHELTERED"
+}

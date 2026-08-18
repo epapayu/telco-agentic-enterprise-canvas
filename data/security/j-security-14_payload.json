@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-security-14",
+  "process_code": "SEC-J14",
+  "process_name": "5G Core Subscriber Privacy (SUPI/SUCI) Encryption Audit Journey",
+  "domain": "Assurance",
+  "etom_l2": "Security Management",
+  "etom_l3": "5G Privacy & Encryption Compliance",
+  "oda_component": "ODA Security (5G Core)",
+  "target_system": "Palo Alto 5G Security / Ericsson UDM",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 181,
+    "records_processed": 1750,
+    "error_rate_pct": 0
+  }
+}

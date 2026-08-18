@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-cloud_it-11",
+  "process_code": "CLOUD-J11",
+  "process_name": "Hybrid Multi-Cloud Kubernetes Cluster Provisioning Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Resource Provisioning",
+  "etom_l3": "Kubernetes Cluster Lifecyle",
+  "oda_component": "ODA Production (Cloud Platform)",
+  "target_system": "Google Cloud Anthos / Terraform Enterprise",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 145,
+    "records_processed": 1000,
+    "error_rate_pct": 0
+  }
+}

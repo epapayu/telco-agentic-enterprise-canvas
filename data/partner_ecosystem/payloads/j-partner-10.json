@@ -1,0 +1,8 @@
+{
+  "audited_partners_count": 300,
+  "vulnerable_apis_found": 2,
+  "vulnerability_type": "OWASP_API1_BROKEN_OBJECT_LEVEL_AUTH",
+  "remediation_deadline_days": 14,
+  "re_scan_verdict": "VULNERABILITY_FIXED",
+  "status": "PARTNER_SECURITY_AUDIT_PASSED"
+}

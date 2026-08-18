@@ -1,0 +1,13 @@
+{
+  "offer_id": "OFFER-5G-ULTRA-GAMER",
+  "name": "5G SA Ultra Gamer Plan",
+  "price_usd_monthly": 85,
+  "speed_cap_downlink_mbps": 2000,
+  "qci_tier": 3,
+  "included_perks": [
+    "GeForce NOW Priority 12mo",
+    "Uncapped Hotspot"
+  ],
+  "tmf620_compliance": "VERIFIED_100PCT",
+  "status": "PUBLISHED_TO_OMNICHANNEL"
+}

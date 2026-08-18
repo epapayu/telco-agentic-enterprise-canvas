@@ -1,0 +1,8 @@
+{
+  "service_order_id": "SO-9901-TMF641",
+  "target_device": "PE-ROUTER-DAL-01",
+  "interface_id": "TenGigE0/0/0/1.402",
+  "vlan_id": 402,
+  "netconf_xml_payload": "<config><interfaces xmlns=\"http://cisco.com/ns/yang/Cisco-IOS-XR-ifmgr-cfg\"><interface><interface-name>TenGigE0/0/0/1.402</interface-name></interface></interfaces></config>",
+  "commit_status": "NETCONF_TRANSACTION_SUCCESSFUL"
+}

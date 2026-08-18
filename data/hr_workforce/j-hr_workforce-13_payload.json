@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-hr_workforce-13",
+  "process_code": "HR-J13",
+  "process_name": "Employee Onboarding & Equipment Auto-Provisioning Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Workforce Provisioning",
+  "etom_l3": "Employee IT Onboarding",
+  "oda_component": "ODA Operations (HR IT)",
+  "target_system": "ServiceNow HR Service Delivery / Okta",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 169,
+    "records_processed": 1500,
+    "error_rate_pct": 0
+  }
+}

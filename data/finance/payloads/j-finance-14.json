@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-finance-14",
+  "process_code": "FIN-J14",
+  "process_name": "SAP S/4HANA General Ledger Period-End Closing Journey",
+  "domain": "Strategy & Commit",
+  "etom_l2": "Financial Operations",
+  "etom_l3": "General Ledger Period-End Close",
+  "oda_component": "ODA Operations (ERP)",
+  "target_system": "SAP S/4HANA Finance",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 181,
+    "records_processed": 1750,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "plan_id": "CAP-IT-HYBRID-2026-Q3",
+  "clusters_analyzed": [
+    {
+      "cluster_name": "gke-prod-us-central1",
+      "current_vcpus": 4800,
+      "projected_vcpus_90d": 7200,
+      "current_memory_tb": 19.2,
+      "projected_memory_90d_tb": 28.8,
+      "exhaustion_days": 48,
+      "recommended_action": "EXPAND_N2D_STANDARD_32_NODEPOOL"
+    },
+    {
+      "cluster_name": "aws-eks-billing-east1",
+      "current_vcpus": 2400,
+      "projected_vcpus_90d": 3100,
+      "exhaustion_days": 72,
+      "recommended_action": "CONVERT_TO_SAVINGS_PLANS_3YR"
+    }
+  ],
+  "total_projected_monthly_savings_usd": 70000,
+  "status": "CAPACITY_EXPANSION_SCHEDULED"
+}

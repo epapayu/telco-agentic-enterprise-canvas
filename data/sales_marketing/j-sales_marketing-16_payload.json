@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-sales_marketing-16",
+  "process_code": "SALES-J16",
+  "process_name": "Enterprise RFP Response Generation & Pricing Quote Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Sales Management",
+  "etom_l3": "RFP Proposal Generation",
+  "oda_component": "ODA Engagement (B2B Portal)",
+  "target_system": "Loopio RFP / Vertex AI Search",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 205,
+    "records_processed": 2250,
+    "error_rate_pct": 0
+  }
+}

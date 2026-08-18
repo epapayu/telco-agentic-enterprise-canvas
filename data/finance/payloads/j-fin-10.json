@@ -1,0 +1,9 @@
+{
+  "tower_site_id": "TOWER-CHI-99018",
+  "lease_term_years": 10,
+  "monthly_rent_usd": 2500,
+  "annual_escalation_pct": 3,
+  "calculated_rou_asset_usd": 245000,
+  "discount_rate_pct": 5.5,
+  "ifrs_16_schedule_status": "ACTIVE_IN_SAP"
+}

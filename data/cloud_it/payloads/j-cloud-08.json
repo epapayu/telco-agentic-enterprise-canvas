@@ -1,0 +1,8 @@
+{
+  "projects_scanned": 140,
+  "overly_permissive_roles_found": 45,
+  "action_taken": "REPLACED_EDITOR_WITH_GRANULAR_ROLES",
+  "compliance_score_pct": 100,
+  "security_risk_reduction_pct": 82.5,
+  "status": "IAM_LEAST_PRIVILEGE_ENFORCED"
+}

@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-cx-16",
+  "process_code": "CX-J16",
+  "process_name": "Device Repair & Replacement Status Telemetry Journey",
+  "domain": "Assurance",
+  "etom_l2": "Problem Handling",
+  "etom_l3": "Device Repair Lifecycle Management",
+  "oda_component": "ODA Engagement",
+  "target_system": "Asurion Platform / ServiceNow",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 205,
+    "records_processed": 2250,
+    "error_rate_pct": 0
+  }
+}

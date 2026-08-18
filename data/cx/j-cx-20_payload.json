@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-cx-20",
+  "process_code": "CX-J20",
+  "process_name": "Autonomous Bill Inquiry & Usage Anomaly Explanation Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Customer Relationship Management",
+  "etom_l3": "Bill Inquiry Resolution",
+  "oda_component": "ODA Engagement (Bot Platform)",
+  "target_system": "Amdocs Billing / Vertex AI",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 253,
+    "records_processed": 3250,
+    "error_rate_pct": 0
+  }
+}

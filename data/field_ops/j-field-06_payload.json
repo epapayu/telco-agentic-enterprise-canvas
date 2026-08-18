@@ -1,0 +1,9 @@
+{
+  "work_order_id": "WO-FTTH-990182",
+  "optical_power_dbm": -18.2,
+  "speedtest_down_mbps": 942.5,
+  "speedtest_up_mbps": 938,
+  "wifi_ssid": "Telco-Fiber-9018",
+  "customer_signature_captured": true,
+  "status": "INSTALLATION_VERIFIED_COMPLETE"
+}

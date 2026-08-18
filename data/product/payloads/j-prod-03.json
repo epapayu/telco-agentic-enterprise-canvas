@@ -1,0 +1,8 @@
+{
+  "partner_name": "Disney Plus",
+  "perk_id": "PERK-DISNEY-12MO",
+  "wholesale_cost_per_sub_usd": 8,
+  "activation_url": "https://disneyplus.com/redeem?token=TELCO-990182",
+  "subscriber_msisdn": "+14155557788",
+  "status": "PARTNER_PERK_ACTIVATED"
+}

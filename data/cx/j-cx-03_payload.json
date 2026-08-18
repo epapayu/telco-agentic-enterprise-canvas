@@ -1,0 +1,9 @@
+{
+  "customer_id": "CUST-VIP-99102",
+  "arpu_usd": 185,
+  "tenure_months": 48,
+  "churn_probability": 0.89,
+  "primary_reason": "RECENT_DROPPED_CALLS_AT_HOME",
+  "recommended_incentive": "5G_HOME_BOOSTER_PLUS_15PCT_DISCOUNT",
+  "action_status": "VIP_CONCIERGE_DISPATCHED"
+}

@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-data_ai-17",
+  "process_code": "CDO-J17",
+  "process_name": "Responsible AI Safety & Hallucination Audit Pipeline Journey",
+  "domain": "Assurance",
+  "etom_l2": "Data Management",
+  "etom_l3": "Responsible AI Governance",
+  "oda_component": "ODA Intelligence (AI Safety)",
+  "target_system": "Google Cloud Vertex AI Evaluation",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 217,
+    "records_processed": 2500,
+    "error_rate_pct": 0
+  }
+}

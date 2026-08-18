@@ -1,0 +1,9 @@
+{
+  "region": "Chicago_Metro",
+  "affected_protocol": "VoNR / SIP",
+  "error_code": "SIP_503_SERVICE_UNAVAILABLE",
+  "root_cause_node": "S-CSCF-CHI-03",
+  "failure_reason": "PROCESS_MEMORY_EXHAUSTION",
+  "traffic_drained_to": "S-CSCF-CHI-04",
+  "call_drop_rate_post_fix_pct": 0.12
+}

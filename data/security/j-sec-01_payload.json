@@ -1,0 +1,10 @@
+{
+  "attack_id": "DDOS-2026-0728-01",
+  "target_ip": "198.51.100.1",
+  "peak_volume_gbps": 840.5,
+  "attack_vector": "UDP_AMP_AND_SYN_FLOOD",
+  "flowspec_rule": "match src-port 80 dst 198.51.100.1/32 then discard",
+  "mitigation_time_sec": 14.2,
+  "legitimate_traffic_impact_pct": 0,
+  "status": "ATTACK_MITIGATED"
+}

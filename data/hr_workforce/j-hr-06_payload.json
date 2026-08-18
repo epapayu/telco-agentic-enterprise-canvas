@@ -1,0 +1,11 @@
+{
+  "department_audited": "5G Core Engineering",
+  "teams_at_burnout_risk": 3,
+  "primary_indicators": [
+    "AFTER_HOURS_WORK_SPIKE",
+    "ZERO_PTO_TAKEN_6MONTHS"
+  ],
+  "recommended_action": "MANDATORY_WELLNESS_RECHARGE_DAYS",
+  "manager_coaching_issued": true,
+  "status": "WELLBEING_INTERVENTION_ACTIVE"
+}

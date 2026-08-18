@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-cloud_it-20",
+  "process_code": "CLOUD-J20",
+  "process_name": "Multi-Cloud Network Interconnect (Cloud Interconnect) Tuning Journey",
+  "domain": "Assurance",
+  "etom_l2": "Resource Performance Management",
+  "etom_l3": "Cloud Interconnect Monitoring",
+  "oda_component": "ODA Production (Networking)",
+  "target_system": "Equinix Fabric / Google Cloud Interconnect",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 253,
+    "records_processed": 3250,
+    "error_rate_pct": 0
+  }
+}

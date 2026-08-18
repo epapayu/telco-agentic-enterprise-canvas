@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-hr_workforce-17",
+  "process_code": "HR-J17",
+  "process_name": "Contractor & Vendor Workforce Access Management Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Workforce Provisioning",
+  "etom_l3": "Contractor Access Lifecycle",
+  "oda_component": "ODA Security (Vendor HR)",
+  "target_system": "Fieldglass Vendor Management / SAP",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 217,
+    "records_processed": 2500,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "dispute_id": "DSP-CARRIER-ORANGE-99",
+  "disputing_carrier": "Orange France",
+  "suspect_destination": "Latvia Premium (+371)",
+  "disputed_amount_usd": 120000,
+  "confirmed_iat_fraud_amount_usd": 92000,
+  "revised_settlement_usd": 28000,
+  "status": "DISPUTE_RECONCILED_CREDIT_ISSUED"
+}

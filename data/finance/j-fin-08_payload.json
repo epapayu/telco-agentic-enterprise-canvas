@@ -1,0 +1,9 @@
+{
+  "cost_center": "CC-NET-UTILITIES-TEXAS",
+  "monthly_budget_usd": 1200000,
+  "current_spend_day15_usd": 1020000,
+  "budget_consumption_pct": 85,
+  "root_cause": "HEATWAVE_ELECTRICITY_PRICE_SURGE",
+  "reallocation_approved_usd": 450000,
+  "status": "BUDGET_REALLOCATED_ESCALATED"
+}

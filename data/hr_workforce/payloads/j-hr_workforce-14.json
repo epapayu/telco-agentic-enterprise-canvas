@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-hr_workforce-14",
+  "process_code": "HR-J14",
+  "process_name": "Call Center Agent Shift Scheduling & Work-Life Balance Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Workforce Operations",
+  "etom_l3": "Shift Scheduling & Preference Optimization",
+  "oda_component": "ODA Operations (WFM)",
+  "target_system": "NICE Workforce Management / Verint WFM",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 181,
+    "records_processed": 1750,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-field_ops-13",
+  "process_code": "FIELD-J13",
+  "process_name": "Field Spare Parts Inventory & Mobile Van Stock Tracking Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Resource Provisioning",
+  "etom_l3": "Mobile Van Inventory Tracking",
+  "oda_component": "ODA Operations (Inventory)",
+  "target_system": "SAP Inventory Management / Zebra RFID",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 169,
+    "records_processed": 1500,
+    "error_rate_pct": 0
+  }
+}

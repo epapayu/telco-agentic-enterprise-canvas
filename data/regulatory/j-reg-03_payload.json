@@ -1,0 +1,14 @@
+{
+  "gdpr_request_id": "GDPR-DEL-2026-9018",
+  "customer_id": "CUST-EU-881902",
+  "databases_purged_count": 40,
+  "pii_fields_erased": [
+    "NAME",
+    "EMAIL",
+    "GPS_LOGS",
+    "CALL_TRANSCRIPTS"
+  ],
+  "tax_records_retained_legal_hold": "SAP_FINANCE_7YEAR_TAX",
+  "erasure_completion_time_hrs": 3.2,
+  "status": "ERASURE_CERTIFICATE_ISSUED"
+}

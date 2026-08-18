@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-product-19",
+  "process_code": "PROD-J19",
+  "process_name": "Gaming Low-Latency QoS Slice Product Offering Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Product Capability Delivery",
+  "etom_l3": "QoS Slice Commercialization",
+  "oda_component": "ODA Core Commerce (Policy)",
+  "target_system": "Ericsson Dynamic End-User Boost",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 241,
+    "records_processed": 3000,
+    "error_rate_pct": 0
+  }
+}

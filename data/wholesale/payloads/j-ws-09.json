@@ -1,0 +1,9 @@
+{
+  "tenant_name": "Chicago Trading Firm LLC",
+  "rack_id": "RACK-CHI-CO01-402",
+  "base_space_lease_usd": 1500,
+  "metered_power_kwh": 4200,
+  "power_rate_per_kwh_usd": 0.15,
+  "total_invoice_usd": 2130,
+  "status": "INVOICE_GENERATED_POSTED"
+}

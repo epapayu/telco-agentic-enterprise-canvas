@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-product-16",
+  "process_code": "PROD-J16",
+  "process_name": "Family Multi-Device Shareable Data Pack Creation Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Product Capability Delivery",
+  "etom_l3": "Shared Bundle Packaging",
+  "oda_component": "ODA Core Commerce",
+  "target_system": "Amdocs Billing Catalog",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 205,
+    "records_processed": 2250,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-network-13",
+  "process_code": "NET-J13",
+  "process_name": "Optical DWDM Wavelength Rerouting & Fiber Protection Journey",
+  "domain": "Assurance",
+  "etom_l2": "Resource Trouble Management",
+  "etom_l3": "Optical Layer Self-Healing",
+  "oda_component": "ODA Production (Optical Core)",
+  "target_system": "Ciena MCP / Huawei NCE",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 169,
+    "records_processed": 1500,
+    "error_rate_pct": 0
+  }
+}

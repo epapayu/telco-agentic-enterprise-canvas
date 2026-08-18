@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-regulatory-15",
+  "process_code": "REG-J15",
+  "process_name": "Net Neutrality Traffic Management Audit & Reporting Journey",
+  "domain": "Assurance",
+  "etom_l2": "Regulatory Compliance",
+  "etom_l3": "Net Neutrality Traffic Audit",
+  "oda_component": "ODA Production (DPI)",
+  "target_system": "Allot Service Gateway / Sandvine",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 193,
+    "records_processed": 2000,
+    "error_rate_pct": 0
+  }
+}

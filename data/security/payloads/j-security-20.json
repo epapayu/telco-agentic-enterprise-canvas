@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-security-20",
+  "process_code": "SEC-J20",
+  "process_name": "Automated Container Image Vulnerability Patching Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Security Management",
+  "etom_l3": "Container Vulnerability Management",
+  "oda_component": "ODA Security (DevSecOps)",
+  "target_system": "JFrog Xray / Aqua Security",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 253,
+    "records_processed": 3250,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-regulatory-18",
+  "process_code": "REG-J18",
+  "process_name": "Environmental Impact Assessment for Cell Tower Sites Journey",
+  "domain": "Strategy & Commit",
+  "etom_l2": "Regulatory Compliance",
+  "etom_l3": "Environmental & RF Safety",
+  "oda_component": "ODA Operations (Site Dev)",
+  "target_system": "IXPlan RF Safety / EHS Software",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 229,
+    "records_processed": 2750,
+    "error_rate_pct": 0
+  }
+}

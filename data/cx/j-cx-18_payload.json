@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-cx-18",
+  "process_code": "CX-J18",
+  "process_name": "International Roaming Day-Pass Self-Service Activation Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Product Ordering Handling",
+  "etom_l3": "Roaming Activation Management",
+  "oda_component": "ODA Core Commerce",
+  "target_system": "Syniverse Roaming Gateway",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 229,
+    "records_processed": 2750,
+    "error_rate_pct": 0
+  }
+}

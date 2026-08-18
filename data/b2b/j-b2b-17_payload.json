@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-b2b-17",
+  "process_code": "B2B-J17",
+  "process_name": "Enterprise SIP Trunking Capacity Upgrade Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Resource Performance Management",
+  "etom_l3": "SIP Trunking Scaling",
+  "oda_component": "ODA Production (Voice Edge)",
+  "target_system": "Ribbon SBC / Audiocodes Session Director",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 217,
+    "records_processed": 2500,
+    "error_rate_pct": 0
+  }
+}

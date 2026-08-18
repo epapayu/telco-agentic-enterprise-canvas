@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-data_ai-19",
+  "process_code": "CDO-J19",
+  "process_name": "Data Privacy Anonymization & PII Masking Pipeline Journey",
+  "domain": "Assurance",
+  "etom_l2": "Data Management",
+  "etom_l3": "PII Anonymization Pipeline",
+  "oda_component": "ODA Intelligence (Data Privacy)",
+  "target_system": "Google Cloud Sensitive Data Protection (DLP)",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 241,
+    "records_processed": 3000,
+    "error_rate_pct": 0
+  }
+}

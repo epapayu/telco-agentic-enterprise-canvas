@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-data_ai-11",
+  "process_code": "CDO-J11",
+  "process_name": "Feature Store Pipeline for Predictive Network Anomaly Models Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Data Management",
+  "etom_l3": "Feature Store Engineering",
+  "oda_component": "ODA Intelligence (Data Mesh)",
+  "target_system": "Google Cloud Vertex AI Feature Store / Feast",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 145,
+    "records_processed": 1000,
+    "error_rate_pct": 0
+  }
+}

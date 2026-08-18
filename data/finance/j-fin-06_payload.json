@@ -1,0 +1,8 @@
+{
+  "net_fx_exposure_eur": 85000000,
+  "simulated_currency_shock": "-5% EUR/USD",
+  "hedging_recommendation": "BUY_FORWARD_50M_EURUSD_6MONTHS",
+  "forward_rate_locked": 1.0845,
+  "margin_protected_usd": 4250000,
+  "trade_status": "EXECUTED_ON_BLOOMBERG"
+}

@@ -1,0 +1,9 @@
+{
+  "asset_id": "ASSET-SPECTRUM-CBAND-01",
+  "original_cost_usd": 2400000000,
+  "useful_life_years": 20,
+  "monthly_amortization_usd": 10000000,
+  "accumulated_amortization_usd": 360000000,
+  "ifrs_16_compliant": true,
+  "status": "JOURNAL_ENTRY_POSTED"
+}

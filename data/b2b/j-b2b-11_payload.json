@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-b2b-11",
+  "process_code": "B2B-J11",
+  "process_name": "Enterprise SD-WAN Multi-Cloud Gateways Provisioning Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Service Fulfilling",
+  "etom_l3": "SD-WAN Gateway Deployment",
+  "oda_component": "ODA Production (SD-WAN)",
+  "target_system": "Cisco Viptela / Fortinet Manager",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 145,
+    "records_processed": 1000,
+    "error_rate_pct": 0
+  }
+}

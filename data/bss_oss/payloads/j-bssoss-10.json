@@ -1,0 +1,10 @@
+{
+  "client_id": "APP-FINTECH-PAYSAFE-01",
+  "api_endpoint": "/camara/sim-swap/v1/check",
+  "calls_in_window": 10000,
+  "allowed_quota": 5000,
+  "http_response_code": 429,
+  "overage_billing_enabled": true,
+  "overage_charge_usd": 250,
+  "status": "RATE_LIMITED_OVERAGE_BILLED"
+}

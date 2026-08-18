@@ -1,0 +1,11 @@
+{
+  "invoice_number": "INV-2026-07-88901",
+  "billing_cycle": 15,
+  "account_id": "ACCT-990182",
+  "mrc_recurring_usd": 85,
+  "usage_rated_usd": 12.4,
+  "taxes_fees_usd": 9.8,
+  "total_amount_due_usd": 107.2,
+  "audit_status": "PASSED_ZERO_ANOMALIES",
+  "pdf_url": "https://storage.telecom.com/invoices/INV-2026-07-88901.pdf"
+}

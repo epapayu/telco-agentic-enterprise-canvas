@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-sales_marketing-13",
+  "process_code": "SALES-J13",
+  "process_name": "Digital Ad Campaign Lead Qualification & Scoring Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Marketing Management",
+  "etom_l3": "Lead Scoring & Assignment",
+  "oda_component": "ODA Engagement (Lead Management)",
+  "target_system": "Marketo Engage / Salesforce Sales Cloud",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 169,
+    "records_processed": 1500,
+    "error_rate_pct": 0
+  }
+}

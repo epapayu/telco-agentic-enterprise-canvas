@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-b2b-20",
+  "process_code": "B2B-J20",
+  "process_name": "Enterprise Bulk SIM Activation & eUICC Profile Push Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Service Fulfilling",
+  "etom_l3": "Bulk eUICC Provisioning",
+  "oda_component": "ODA Core Commerce",
+  "target_system": "IDEMIA Smart Connect / G+D AirOn",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 253,
+    "records_processed": 3250,
+    "error_rate_pct": 0
+  }
+}

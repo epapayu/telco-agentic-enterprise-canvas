@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-product-15",
+  "process_code": "PROD-J15",
+  "process_name": "Zero-Rating Data Bundle Configuration & Audit Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Product Capability Delivery",
+  "etom_l3": "Zero-Rating Policy Definition",
+  "oda_component": "ODA Core Commerce",
+  "target_system": "Oracle Policy Management / Cisco PCRF",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 193,
+    "records_processed": 2000,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-field_ops-20",
+  "process_code": "FIELD-J20",
+  "process_name": "Disaster Recovery COOW (Cell on Wheels) Deployment Journey",
+  "domain": "Assurance",
+  "etom_l2": "Resource Trouble Management",
+  "etom_l3": "Disaster Recovery COW Deployment",
+  "oda_component": "ODA Operations (Emergency Response)",
+  "target_system": "FirstNet Emergency Portal / Ericsson",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 253,
+    "records_processed": 3250,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-finance-11",
+  "process_code": "FIN-J11",
+  "process_name": "Real-Time Revenue Leakage Detection & CDR Reconciliation Journey",
+  "domain": "Assurance",
+  "etom_l2": "Revenue Assurance",
+  "etom_l3": "CDR Reconciliation & Leakage Audit",
+  "oda_component": "ODA Intelligence (RAFM)",
+  "target_system": "Subex ROC Revenue Assurance / WeDo RAID",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 145,
+    "records_processed": 1000,
+    "error_rate_pct": 0
+  }
+}

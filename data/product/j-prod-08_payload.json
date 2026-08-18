@@ -1,0 +1,8 @@
+{
+  "plan_name": "Eco 5G Carbon-Neutral Plan",
+  "monthly_price_usd": 55,
+  "trees_planted_per_month": 1,
+  "carbon_offset_kg_monthly": 25,
+  "renewable_energy_match_pct": 100,
+  "status": "COMMERCIALLY_ACTIVE"
+}

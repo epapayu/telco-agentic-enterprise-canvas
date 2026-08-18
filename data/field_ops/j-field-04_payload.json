@@ -1,0 +1,9 @@
+{
+  "session_id": "AR-SESS-90182",
+  "hardware_model": "Nokia AirScale Baseband ABIA",
+  "ar_guidance_type": "3D_CAD_CABLE_OVERLAY",
+  "cables_verified_correct": 8,
+  "installation_errors_prevented": 1,
+  "time_saved_minutes": 35,
+  "status": "AR_INSTALLATION_VERIFIED"
+}

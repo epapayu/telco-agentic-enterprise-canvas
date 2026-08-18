@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-data_ai-14",
+  "process_code": "CDO-J14",
+  "process_name": "AI Model Drift Detection & Auto-Retraining Trigger Journey",
+  "domain": "Assurance",
+  "etom_l2": "Data Management",
+  "etom_l3": "MLOps Drift Monitoring",
+  "oda_component": "ODA Intelligence (MLOps)",
+  "target_system": "Evidently AI / Vertex AI Pipelines",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 181,
+    "records_processed": 1750,
+    "error_rate_pct": 0
+  }
+}

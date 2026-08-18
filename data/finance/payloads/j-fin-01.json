@@ -1,0 +1,9 @@
+{
+  "audit_run_id": "RA-2026-0728-01",
+  "cdrs_reconciled": 100000000,
+  "unbilled_cdrs_found": 1420,
+  "missing_tariff_code": "ROAM-UK-VODA-2026",
+  "recovered_revenue_usd": 42000,
+  "leakage_percentage": 0.008,
+  "status": "REVENUE_RECOVERED_AND_BILLED"
+}

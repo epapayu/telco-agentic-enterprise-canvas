@@ -1,0 +1,8 @@
+{
+  "model_name": "ran_traffic_forecaster_v3",
+  "drift_detected": "CONCEPT_DRIFT_SEASONAL_SHIFT",
+  "training_dataset_size_rows": 50000000,
+  "previous_accuracy_pct": 88.4,
+  "retrained_accuracy_pct": 97.2,
+  "endpoint_promotion_status": "PROMOTED_TO_PRODUCTION"
+}

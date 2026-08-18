@@ -1,0 +1,9 @@
+{
+  "disaster_event": "HURRICANE_MIAMI_DC_BLACKOUT",
+  "failed_data_center": "DC-MIAMI-PRIMARY",
+  "failover_target_dc": "DC-ATLANTA-REDUNDANT",
+  "active_sessions_migrated": 10420000,
+  "bgp_convergence_time_seconds": 14.2,
+  "data_loss_packet_pct": 0.001,
+  "status": "FAILOVER_COMPLETE_STABLE"
+}

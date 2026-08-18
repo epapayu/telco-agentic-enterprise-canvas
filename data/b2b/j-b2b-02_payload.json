@@ -1,0 +1,11 @@
+{
+  "rfq_id": "RFQ-LOGISTICS-2026-90",
+  "client_name": "Apex Logistics Global",
+  "requested_service": "Dedicated 10Gbps Dark Fiber Ring",
+  "fiber_trenching_required_meters": 450,
+  "capex_build_cost_usd": 68000,
+  "standard_mrc_usd": 8500,
+  "requested_discount_pct": 28,
+  "approval_route": "VP_B2B_EXECUTIVE_APPROVAL_REQUIRED",
+  "calculated_irr_pct": 19.4
+}

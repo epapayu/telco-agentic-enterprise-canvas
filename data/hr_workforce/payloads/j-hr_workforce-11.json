@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-hr_workforce-11",
+  "process_code": "HR-J11",
+  "process_name": "Field Technician Safety Certification & Renewal Tracking Journey",
+  "domain": "Assurance",
+  "etom_l2": "Workforce Development",
+  "etom_l3": "Safety Certification Tracking",
+  "oda_component": "ODA Operations (HR Safety)",
+  "target_system": "Cornerstone OnDemand / Workday",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 145,
+    "records_processed": 1000,
+    "error_rate_pct": 0
+  }
+}

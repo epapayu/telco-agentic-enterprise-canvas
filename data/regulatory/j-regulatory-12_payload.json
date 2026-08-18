@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-regulatory-12",
+  "process_code": "REG-J12",
+  "process_name": "FCC/National Telecom Authority Spectrum License Renewal Journey",
+  "domain": "Strategy & Commit",
+  "etom_l2": "Regulatory Compliance",
+  "etom_l3": "Spectrum License Audit",
+  "oda_component": "ODA Operations (Regulatory)",
+  "target_system": "LS Telcom SPECTRA / Regulator Portal",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 157,
+    "records_processed": 1250,
+    "error_rate_pct": 0
+  }
+}

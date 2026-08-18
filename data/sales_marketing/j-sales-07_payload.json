@@ -1,0 +1,8 @@
+{
+  "dealer_id": "DEALER-WEST-WIRELESS-402",
+  "verified_activations": 1420,
+  "gross_commission_usd": 106500,
+  "early_churn_chargebacks_usd": 8000,
+  "net_payout_usd": 98500,
+  "ach_payment_status": "DISBURSED"
+}

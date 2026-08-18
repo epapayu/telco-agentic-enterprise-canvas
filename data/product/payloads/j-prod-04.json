@@ -1,0 +1,9 @@
+{
+  "sunset_tariff_id": "PLAN-3G-DATA-2015",
+  "target_migration_tariff_id": "PLAN-5G-MODERN-45USD",
+  "impacted_subscribers_count": 14000,
+  "price_delta_usd": 0,
+  "speed_improvement": "10x_FASTER_5G",
+  "regulatory_notice_sent_date": "2026-07-28",
+  "migration_execution_date": "2026-08-28"
+}

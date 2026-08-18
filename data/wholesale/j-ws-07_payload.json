@@ -1,0 +1,8 @@
+{
+  "developer_app": "EA_SPORTS_MOBILE_GAMING",
+  "camara_api": "Quality-on-Demand (QoD) v0.9",
+  "qos_profile": "E2E_LOW_LATENCY_QCI_3",
+  "session_duration_sec": 3600,
+  "api_call_charge_usd": 0.15,
+  "status": "QOD_SESSION_ACTIVE"
+}

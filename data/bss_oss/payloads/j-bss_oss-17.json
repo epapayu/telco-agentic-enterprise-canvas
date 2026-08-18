@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-bss_oss-17",
+  "process_code": "BSSOSS-J17",
+  "process_name": "Pre-Paid to Post-Paid Migration & Credit Check Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Customer Relationship Management",
+  "etom_l3": "Account Type Migration",
+  "oda_component": "ODA Core Commerce",
+  "target_system": "Experian Credit Gateway / Amdocs BSS",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 217,
+    "records_processed": 2500,
+    "error_rate_pct": 0
+  }
+}

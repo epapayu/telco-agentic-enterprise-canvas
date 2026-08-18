@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-security-18",
+  "process_code": "SEC-J18",
+  "process_name": "Rogue Base Station (IMSI Catcher) Detection & Location Journey",
+  "domain": "Assurance",
+  "etom_l2": "Security Management",
+  "etom_l3": "RF Threat Detection",
+  "oda_component": "ODA Security (RAN Sentinel)",
+  "target_system": "FirstPoint Mobile Guard / Cellular Forensics",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 229,
+    "records_processed": 2750,
+    "error_rate_pct": 0
+  }
+}

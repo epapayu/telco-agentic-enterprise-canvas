@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-cloud_it-17",
+  "process_code": "CLOUD-J17",
+  "process_name": "Enterprise Active Directory Federation Sync Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Resource Provisioning",
+  "etom_l3": "Directory Services Sync",
+  "oda_component": "ODA Security (Identity)",
+  "target_system": "Microsoft Entra ID / Google Cloud Identity",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 217,
+    "records_processed": 2500,
+    "error_rate_pct": 0
+  }
+}

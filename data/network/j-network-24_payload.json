@@ -1,0 +1,18 @@
+{
+  "site_id": "ORAN-CHI-8821",
+  "site_type": "ROOFTOP_3_SECTOR",
+  "open_ran_architecture": {
+    "o_ru_vendor": "Fujitsu 64T64R Massive MIMO",
+    "o_du_profile": "Dell PowerEdge XR8000 (Intel vRAN Boost)",
+    "o_cu_profile": "Red Hat OpenShift on GDC Edge",
+    "split_option": "O-RAN Option 7.2x",
+    "fronthaul_bandwidth_gbps": 75,
+    "ptp_sync_profile": "ITU-T G.8275.1 (Class C < 10ns)"
+  },
+  "rf_coverage_kpi": {
+    "rsrp_coverage_pct_above_95dbm": 98.7,
+    "sinr_average_db": 19.4,
+    "projected_peak_user_throughput_mbps": 1250
+  },
+  "status": "ENGINEERING_DESIGN_PACKAGE_PUBLISHED"
+}

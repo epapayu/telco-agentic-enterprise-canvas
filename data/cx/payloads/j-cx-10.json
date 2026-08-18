@@ -1,0 +1,12 @@
+{
+  "transaction_id": "SIM-SWAP-90182",
+  "msisdn": "+14155553311",
+  "risk_score": 0.91,
+  "risk_factors": [
+    "UNRECOGNIZED_IP_DEVICE",
+    "LOCATION_MISMATCH_500MILES"
+  ],
+  "biometric_verification_result": "PASSED_MATCH_99.4PCT",
+  "camara_api_notification_sent": true,
+  "status": "SWAP_APPROVED_SECURE"
+}

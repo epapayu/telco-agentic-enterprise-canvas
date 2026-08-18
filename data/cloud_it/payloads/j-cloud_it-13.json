@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-cloud_it-13",
+  "process_code": "CLOUD-J13",
+  "process_name": "Multi-Region Cloud Database Disaster Recovery Failover Journey",
+  "domain": "Assurance",
+  "etom_l2": "Resource Trouble Management",
+  "etom_l3": "Disaster Recovery Automation",
+  "oda_component": "ODA Production (Database Cloud)",
+  "target_system": "Google Cloud Spanner / AWS Aurora Global",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 169,
+    "records_processed": 1500,
+    "error_rate_pct": 0
+  }
+}

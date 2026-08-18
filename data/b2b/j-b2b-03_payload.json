@@ -1,0 +1,10 @@
+{
+  "container_id": "CONT-PHARMA-8802",
+  "client_id": "CLIENT-NOVARTIS-GLOBAL",
+  "iccid": "893104109920192837",
+  "current_location": "Port of Rotterdam",
+  "current_temp_celsius": 6.8,
+  "max_allowed_temp_celsius": 4,
+  "cargo_type": "TEMPERATURE_SENSITIVE_VACCINES",
+  "alert_status": "CRITICAL_MAINTENANCE_DISPATCHED"
+}

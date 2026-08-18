@@ -1,0 +1,9 @@
+{
+  "core_component": "AMF-EAST-CLUSTER",
+  "predicted_nas_registrations_per_sec": 45000,
+  "current_pod_count": 4,
+  "scaled_pod_count": 16,
+  "scaling_trigger_lead_time_min": 28,
+  "nrf_routing_rebalanced": true,
+  "status": "AUTO_SCALED_HEALTHY"
+}

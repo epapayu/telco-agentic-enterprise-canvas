@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-regulatory-19",
+  "process_code": "REG-J19",
+  "process_name": "Anti-Spam (Robocall/STIR-SHAKEN) Call Signalling Audit Journey",
+  "domain": "Assurance",
+  "etom_l2": "Regulatory Compliance",
+  "etom_l3": "STIR-SHAKEN Call Attestation",
+  "oda_component": "ODA Production (SIP Core)",
+  "target_system": "TransNexus ClearIP / Neustar",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 241,
+    "records_processed": 3000,
+    "error_rate_pct": 0
+  }
+}

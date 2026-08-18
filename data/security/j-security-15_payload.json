@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-security-15",
+  "process_code": "SEC-J15",
+  "process_name": "Ransomware Infection Isolation & Edge Quarantining Journey",
+  "domain": "Assurance",
+  "etom_l2": "Security Management",
+  "etom_l3": "Endpoint Threat Isolation",
+  "oda_component": "ODA Security (EDR)",
+  "target_system": "CrowdStrike Falcon / Microsoft Defender",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 193,
+    "records_processed": 2000,
+    "error_rate_pct": 0
+  }
+}

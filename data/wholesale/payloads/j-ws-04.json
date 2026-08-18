@@ -1,0 +1,9 @@
+{
+  "contract_id": "SUBSEA-TAT14-100G-01",
+  "client_name": "London Stock Exchange Group",
+  "route": "Bude UK -> Halifax NS -> NYC",
+  "capacity": "100G Optical Wave",
+  "measured_rt_latency_ms": 64.2,
+  "mrc_usd": 45000,
+  "status": "WAVELENGTH_ACTIVE_BILLED"
+}

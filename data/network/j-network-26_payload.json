@@ -1,0 +1,30 @@
+{
+  "srv6_policy_name": "SRV6-POLICY-LOW-LATENCY-URLLC-NYC-CHI",
+  "headend_node": "RTR-NYC-CORE-01",
+  "endpoint_node": "RTR-CHI-CORE-02",
+  "flex_algo_id": 128,
+  "metric_type": "TE_LATENCY",
+  "primary_segment_list": [
+    {
+      "index": 1,
+      "sid": "fc00:500:1::1",
+      "node": "NYC-AGG-PE"
+    },
+    {
+      "index": 2,
+      "sid": "fc00:500:2::1",
+      "node": "PHL-METRO-P"
+    },
+    {
+      "index": 3,
+      "sid": "fc00:500:3::1",
+      "node": "CHI-AGG-PE"
+    }
+  ],
+  "ti_lfa_backup": {
+    "backup_sid": "fc00:500:99::1",
+    "convergence_time_ms": 18.2
+  },
+  "measured_one_way_latency_ms": 3.42,
+  "sla_compliance": "VERIFIED_100_PCT"
+}

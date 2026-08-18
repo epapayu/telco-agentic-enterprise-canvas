@@ -1,0 +1,8 @@
+{
+  "roster_week": "2026-W31",
+  "contact_center_agents_scheduled": 3000,
+  "predicted_peak_wait_time_sec": 22,
+  "erlang_c_headcount_met": true,
+  "shift_swap_enabled": true,
+  "status": "ROSTER_PUBLISHED"
+}

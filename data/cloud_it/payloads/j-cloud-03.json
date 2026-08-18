@@ -1,0 +1,8 @@
+{
+  "app_id": "APP-AUTONOMOUS-DRIVE-VISION",
+  "mec_location": "MEC-NODE-DETROIT-04",
+  "gpu_allocation": "NVIDIA_A100_MIG_1g.10gb",
+  "upf_local_breakout_enabled": true,
+  "measured_edge_latency_ms": 3.4,
+  "status": "EDGE_APP_LIVE"
+}

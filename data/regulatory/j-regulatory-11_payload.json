@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-regulatory-11",
+  "process_code": "REG-J11",
+  "process_name": "Lawful Intercept (LI) Gateway Compliance Audit Journey",
+  "domain": "Assurance",
+  "etom_l2": "Regulatory Compliance",
+  "etom_l3": "Lawful Intercept Gateways",
+  "oda_component": "ODA Security (LI)",
+  "target_system": "SS8 X-Intercept / BAE Systems LI",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 145,
+    "records_processed": 1000,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-network-12",
+  "process_code": "NET-J12",
+  "process_name": "Satellite Backhaul Latency Optimization & Handover Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Resource Provisioning",
+  "etom_l3": "Satellite & Terrestrial Hybrid Routing",
+  "oda_component": "ODA Production (Transport)",
+  "target_system": "Starlink Enterprise / Hughes Gateway",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 157,
+    "records_processed": 1250,
+    "error_rate_pct": 0
+  }
+}

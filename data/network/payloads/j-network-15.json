@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-network-15",
+  "process_code": "NET-J15",
+  "process_name": "Dynamic IP MPLS Core Traffic Engineering & Rebalancing Journey",
+  "domain": "Assurance",
+  "etom_l2": "Resource Performance Management",
+  "etom_l3": "SRv6 Traffic Engineering",
+  "oda_component": "ODA Production (IP Core)",
+  "target_system": "Cisco NSO / Juniper NorthStar",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 193,
+    "records_processed": 2000,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mssp_alert_id": "MSSP-2026-9018",
+  "affected_tenants_count": 4,
+  "malicious_ip": "198.51.100.99",
+  "attack_type": "DISTRIBUTED_SSH_BRUTE_FORCE",
+  "fleet_firewalls_updated": 200,
+  "action_taken": "GLOBAL_IP_DENY_RULE_PUSHED",
+  "mitigation_time_sec": 22
+}

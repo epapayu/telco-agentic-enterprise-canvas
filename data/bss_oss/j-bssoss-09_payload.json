@@ -1,0 +1,10 @@
+{
+  "stripe_event_id": "evt_1P8x920192837",
+  "msisdn": "+14155551212",
+  "topup_amount_usd": 25,
+  "new_balance_usd": 31.4,
+  "ocs_transaction_id": "OCS-TOP-99102",
+  "network_unthrottled": true,
+  "latency_ms": 180,
+  "status": "TOPUP_SUCCESSFUL"
+}

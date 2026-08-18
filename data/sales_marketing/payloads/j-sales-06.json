@@ -1,0 +1,8 @@
+{
+  "subscriber_msisdn": "+14155558811",
+  "days_since_portout": 90,
+  "previous_arpu_usd": 85,
+  "winback_offer": "3YEAR_PRICE_LOCK_50USD_PLUS_200CREDIT",
+  "channel": "SMS_AND_FB_RETARGETING",
+  "winback_status": "RE_ACTIVATED_ESIM_SENT"
+}

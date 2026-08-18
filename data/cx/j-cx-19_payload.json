@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-cx-19",
+  "process_code": "CX-J19",
+  "process_name": "VIP Priority Service SLA Assurance & Concierge Journey",
+  "domain": "Assurance",
+  "etom_l2": "Customer QoS & SLA Management",
+  "etom_l3": "VIP Concierge Handling",
+  "oda_component": "ODA Engagement",
+  "target_system": "Salesforce Service Cloud",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 241,
+    "records_processed": 3000,
+    "error_rate_pct": 0
+  }
+}

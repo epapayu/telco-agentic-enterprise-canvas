@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-regulatory-13",
+  "process_code": "REG-J13",
+  "process_name": "Emergency Call (911/112) Location Accuracy Verification Journey",
+  "domain": "Assurance",
+  "etom_l2": "Regulatory Compliance",
+  "etom_l3": "E911 Location Accuracy",
+  "oda_component": "ODA Production (E911 Gateway)",
+  "target_system": "Comtech E911 / TeleCommunication Systems",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 169,
+    "records_processed": 1500,
+    "error_rate_pct": 0
+  }
+}

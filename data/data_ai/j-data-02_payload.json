@@ -1,0 +1,8 @@
+{
+  "eval_run_id": "EVAL-LLM-2026-9018",
+  "responses_audited_count": 10000,
+  "groundedness_score": 0.992,
+  "hallucination_rate_pct": 0.01,
+  "safety_policy_violations": 0,
+  "status": "LLM_QUALITY_AUDIT_PASSED"
+}

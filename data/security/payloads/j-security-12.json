@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-security-12",
+  "process_code": "SEC-J12",
+  "process_name": "Telecom API Gateway OAuth Token Anomaly Mitigation Journey",
+  "domain": "Assurance",
+  "etom_l2": "Security Management",
+  "etom_l3": "API Security & Threat Mitigation",
+  "oda_component": "ODA Security (API Gateway)",
+  "target_system": "Apigee Sense / Noname Security",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 157,
+    "records_processed": 1250,
+    "error_rate_pct": 0
+  }
+}

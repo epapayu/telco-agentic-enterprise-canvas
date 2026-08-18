@@ -1,0 +1,23 @@
+{
+  "conversion_id": "CONV-2026-90182",
+  "attributed_channels": [
+    {
+      "channel": "TikTok Ads",
+      "weight": 0.2,
+      "touchpoint": "FIRST_TOUCH"
+    },
+    {
+      "channel": "Meta Ads",
+      "weight": 0.3,
+      "touchpoint": "CONSIDERATION"
+    },
+    {
+      "channel": "Google Search",
+      "weight": 0.5,
+      "touchpoint": "LAST_TOUCH"
+    }
+  ],
+  "blended_cac_usd": 62.5,
+  "campaign_roas": 3.85,
+  "status": "BID_STRATEGY_AUTONOMOUSLY_ADJUSTED"
+}

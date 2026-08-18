@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-security-11",
+  "process_code": "SEC-J11",
+  "process_name": "Zero Trust IAM Privilege Escalation Remediation Journey",
+  "domain": "Assurance",
+  "etom_l2": "Security Management",
+  "etom_l3": "IAM Risk Mitigation",
+  "oda_component": "ODA Security (IAM)",
+  "target_system": "Okta Identity Governance / CyberArk",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 145,
+    "records_processed": 1000,
+    "error_rate_pct": 0
+  }
+}

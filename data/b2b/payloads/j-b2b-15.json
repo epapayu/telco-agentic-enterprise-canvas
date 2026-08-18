@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-b2b-15",
+  "process_code": "B2B-J15",
+  "process_name": "B2B SLA Availability Violation Credit Auto-Calculation Journey",
+  "domain": "Assurance",
+  "etom_l2": "Customer QoS & SLA Management",
+  "etom_l3": "B2B SLA Credit Calculation",
+  "oda_component": "ODA Core Commerce",
+  "target_system": "ServiceNow Telecommunications Service Management",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 193,
+    "records_processed": 2000,
+    "error_rate_pct": 0
+  }
+}

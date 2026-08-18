@@ -1,0 +1,8 @@
+{
+  "proposed_plan": "5G_STARTER_UNLIMITED_60USD",
+  "simulated_downgrade_velocity_subscribers": 42000,
+  "gross_arpu_dilution_usd": 1260000,
+  "applied_guardrail": "NEW_LINES_OR_RENEWAL_ONLY",
+  "mitigated_net_revenue_impact_usd": 480000,
+  "simulation_status": "PASSED_WITH_GUARDRAILS"
+}

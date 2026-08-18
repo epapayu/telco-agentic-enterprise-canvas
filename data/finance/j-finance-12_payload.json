@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-finance-12",
+  "process_code": "FIN-J12",
+  "process_name": "Automated Interconnect Settlement & Tap File Audit Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Revenue Assurance",
+  "etom_l3": "Interconnect & TAP File Settlement",
+  "oda_component": "ODA Core Commerce (Wholesale Billing)",
+  "target_system": "CSG Interconnect / Tomia Settlement",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 157,
+    "records_processed": 1250,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "link_id": "MW-RURAL-TOWER-88",
+  "rssi_dbm_before": -42,
+  "rssi_dbm_current": -65.5,
+  "previous_modulation": "1024-QAM",
+  "adapted_modulation": "QPSK",
+  "bandwidth_capacity_mbps_drop": "1000 -> 150",
+  "qos_priority_voice_protected": true,
+  "status": "ACM_ADAPTED_LINK_STABLE"
+}

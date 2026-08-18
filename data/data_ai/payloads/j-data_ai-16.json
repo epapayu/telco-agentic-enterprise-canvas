@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-data_ai-16",
+  "process_code": "CDO-J16",
+  "process_name": "Synthetic Data Generation for Telecom Sandboxes Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Data Management",
+  "etom_l3": "Synthetic Data Generation",
+  "oda_component": "ODA Intelligence (Data Privacy)",
+  "target_system": "Gretel.ai / Mostly AI",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 205,
+    "records_processed": 2250,
+    "error_rate_pct": 0
+  }
+}

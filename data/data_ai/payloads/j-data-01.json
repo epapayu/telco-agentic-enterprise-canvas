@@ -1,0 +1,8 @@
+{
+  "pipeline_id": "PIPE-BIGQUERY-STREAM-01",
+  "daily_throughput_pb": 1.2,
+  "tables_updated": 1400,
+  "dbt_lineage_status": "LINEAGE_DAG_SYNCHRONIZED",
+  "data_quality_score_pct": 99.98,
+  "status": "LAKEHOUSE_PIPELINE_HEALTHY"
+}

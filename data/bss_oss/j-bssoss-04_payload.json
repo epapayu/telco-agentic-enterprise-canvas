@@ -1,0 +1,16 @@
+{
+  "commercial_offer_id": "OFFER-5G-GAMING",
+  "tmf620_spec_version": "v4.0",
+  "mapped_technical_spec_id": "CFS-GAMING-QOS-8",
+  "attributes_synced": [
+    {
+      "name": "QCI_LEVEL",
+      "value": "3"
+    },
+    {
+      "name": "MAX_LATENCY_MS",
+      "value": "12"
+    }
+  ],
+  "sync_status": "SUCCESSFULLY_PROVISIONED_IN_OSS"
+}

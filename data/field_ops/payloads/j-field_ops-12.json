@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-field_ops-12",
+  "process_code": "FIELD-J12",
+  "process_name": "Urgent Fiber Outage Field Technician Route Optimization Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Resource Trouble Management",
+  "etom_l3": "Field Route Optimization",
+  "oda_component": "ODA Operations (Dispatch)",
+  "target_system": "Salesforce Field Service / TOA Technologies",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 157,
+    "records_processed": 1250,
+    "error_rate_pct": 0
+  }
+}

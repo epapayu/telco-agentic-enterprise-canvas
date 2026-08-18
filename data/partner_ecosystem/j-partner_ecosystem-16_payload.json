@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-partner_ecosystem-16",
+  "process_code": "PARTNER-J16",
+  "process_name": "Edge Computing Application Developer Onboarding Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Partner Management",
+  "etom_l3": "Developer Ecosystem Onboarding",
+  "oda_component": "ODA Engagement (Developer Portal)",
+  "target_system": "Google Cloud Vertex AI / Edge Developer Portal",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 205,
+    "records_processed": 2250,
+    "error_rate_pct": 0
+  }
+}

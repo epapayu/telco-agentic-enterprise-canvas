@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-product-13",
+  "process_code": "PROD-J13",
+  "process_name": "Dynamic Real-Time Tariff Promotion & A/B Testing Journey",
+  "domain": "Strategy & Commit",
+  "etom_l2": "Product Development & Management",
+  "etom_l3": "Tariff A/B Testing",
+  "oda_component": "ODA Intelligence (Marketing Analytics)",
+  "target_system": "Optimizely / Amdocs Digital Catalog",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 169,
+    "records_processed": 1500,
+    "error_rate_pct": 0
+  }
+}

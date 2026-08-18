@@ -1,0 +1,11 @@
+{
+  "addon_name": "Satellite Direct-to-Cell Global Pass",
+  "price_usd_monthly": 10,
+  "partner_network": "AST SpaceMobile / Starlink",
+  "supported_services": [
+    "EMERGENCY_SOS",
+    "SMS_TEXT_MESSAGING"
+  ],
+  "compatible_device_standard": "3GPP_REL_17_NTN",
+  "status": "OFFER_LIVE"
+}

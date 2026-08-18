@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-b2b-13",
+  "process_code": "B2B-J13",
+  "process_name": "Dedicated Dark Fiber Lease Circuit Activation Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Resource Provisioning",
+  "etom_l3": "Dark Fiber Provisioning",
+  "oda_component": "ODA Production (Transport)",
+  "target_system": "Ciena BluePlanet / Nokia NCE",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 169,
+    "records_processed": 1500,
+    "error_rate_pct": 0
+  }
+}

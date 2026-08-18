@@ -1,0 +1,10 @@
+{
+  "cve_id": "CVE-2026-8801",
+  "cvss_score": 9.8,
+  "nodes_scanned": 5000,
+  "vulnerable_nodes_found": 3420,
+  "livepatch_technique": "REDHAT_KPATCH_NO_REBOOT",
+  "successful_patches": 3420,
+  "compliance_pct": 100,
+  "status": "ZERO_DAY_PATCHED"
+}

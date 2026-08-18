@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-data_ai-15",
+  "process_code": "CDO-J15",
+  "process_name": "Customer Data Platform (CDP) Identity Resolution Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Data Management",
+  "etom_l3": "CDP Identity Resolution",
+  "oda_component": "ODA Intelligence (CDP)",
+  "target_system": "Segment / ActionIQ / BigQuery",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 193,
+    "records_processed": 2000,
+    "error_rate_pct": 0
+  }
+}

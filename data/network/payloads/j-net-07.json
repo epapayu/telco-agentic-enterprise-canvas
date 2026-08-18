@@ -1,0 +1,8 @@
+{
+  "release_id": "ORAN-ODU-V2.4.1",
+  "canary_nodes_count": 10,
+  "rrc_setup_success_pct": 99.92,
+  "latency_p99_ms": 4.1,
+  "kpi_regression_detected": false,
+  "fleet_promotion_status": "APPROVED_FOR_FLEET_ROLLOUT"
+}

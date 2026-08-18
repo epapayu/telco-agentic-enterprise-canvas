@@ -1,0 +1,10 @@
+{
+  "cpe_mac": "AA:BB:CC:11:22:33",
+  "subscriber_id": "SUB-BB-49021",
+  "initial_download_mbps": 18.4,
+  "post_optimization_download_mbps": 245.8,
+  "channel_changed_from": 6,
+  "channel_changed_to": 36,
+  "connected_devices": 14,
+  "status": "OPTIMIZATION_SUCCESSFUL"
+}

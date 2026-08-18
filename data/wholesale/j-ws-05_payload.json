@@ -1,0 +1,9 @@
+{
+  "aggregator_name": "Sinch Global Messaging",
+  "messages_processed_batch": 1000000,
+  "sender_id_verified": "CHASE-BANK",
+  "spam_dropped_count": 142,
+  "wholesale_rate_per_sms_usd": 0.008,
+  "total_batch_revenue_usd": 8000,
+  "status": "DELIVERED_AND_BILLED"
+}

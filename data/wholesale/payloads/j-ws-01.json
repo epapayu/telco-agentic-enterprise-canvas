@@ -1,0 +1,9 @@
+{
+  "nrtrde_file_id": "NRTRDE-VODAUK-9018",
+  "subscriber_imsi": "310410990182345",
+  "visited_network": "Vodafone UK (234-15)",
+  "data_volume_mb_10min": 5120,
+  "ingestion_delay_minutes": 3.2,
+  "fraud_verdict": "HIGH_VELOCITY_ROAMING_FRAUD",
+  "status": "ROAMING_SESSION_TERMINATED"
+}

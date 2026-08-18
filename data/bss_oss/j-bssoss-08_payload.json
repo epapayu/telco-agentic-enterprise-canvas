@@ -1,0 +1,10 @@
+{
+  "dispute_id": "DSP-901823",
+  "partner_name": "Netflix Inc",
+  "original_transaction_id": "TX-NFLX-88102",
+  "amount_usd": 14.99,
+  "reversal_token": "REV-AUTH-990182",
+  "customer_credit_applied": true,
+  "partner_settlement_ledger_updated": true,
+  "status": "RESOLVED_CLOSED"
+}

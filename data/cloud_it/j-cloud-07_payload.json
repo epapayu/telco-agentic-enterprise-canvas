@@ -1,0 +1,9 @@
+{
+  "vnf_id": "VNF-VSBC-ORACLE-01",
+  "previous_version": "v9.1.0",
+  "upgraded_version": "v9.2.0",
+  "openstack_tenant": "TELCO-VOICE-CORE",
+  "migration_technique": "BLUE_GREEN_HITLESS",
+  "active_sip_calls_dropped": 0,
+  "status": "UPGRADE_SUCCESSFUL"
+}

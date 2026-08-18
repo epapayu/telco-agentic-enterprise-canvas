@@ -1,0 +1,9 @@
+{
+  "bopis_order_id": "BOPIS-NYC-9018",
+  "store_location": "Store #104 - 5th Ave NYC",
+  "item_sku": "IPHONE16-PRO-256-BLK",
+  "pickup_locker_number": "LOCKER-04",
+  "pickup_pin_code": "901823",
+  "pickup_ready_time_minutes": 24,
+  "status": "READY_FOR_CUSTOMER_PICKUP"
+}

@@ -1,0 +1,8 @@
+{
+  "loan_id": "LOAN-2026-9901",
+  "msisdn": "+14155552233",
+  "granted_data_gb": 1,
+  "loan_fee_usd": 2,
+  "repayment_trigger": "NEXT_TOPUP_AUTOMATIC_DEDUCTION",
+  "status": "LOAN_GRANTED_DATA_ACTIVE"
+}

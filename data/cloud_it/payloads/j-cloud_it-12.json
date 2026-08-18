@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-cloud_it-12",
+  "process_code": "CLOUD-J12",
+  "process_name": "Automated FinOps Cloud Instance Rightsizing Journey",
+  "domain": "Strategy & Commit",
+  "etom_l2": "Resource Performance Management",
+  "etom_l3": "FinOps Cost Optimization",
+  "oda_component": "ODA Production (FinOps)",
+  "target_system": "Google Cloud Recommender / Anodot",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 157,
+    "records_processed": 1250,
+    "error_rate_pct": 0
+  }
+}

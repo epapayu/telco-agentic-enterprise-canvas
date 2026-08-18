@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-finance-19",
+  "process_code": "FIN-J19",
+  "process_name": "Dealer Commission Calculation & Clam Reconciliation Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Financial Operations",
+  "etom_l3": "Dealer Commission Settlement",
+  "oda_component": "ODA Core Commerce",
+  "target_system": "Varicent Incentive Compensation / CallidusCloud",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 241,
+    "records_processed": 3000,
+    "error_rate_pct": 0
+  }
+}

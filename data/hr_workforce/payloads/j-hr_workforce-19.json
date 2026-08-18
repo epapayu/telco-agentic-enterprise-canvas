@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-hr_workforce-19",
+  "process_code": "HR-J19",
+  "process_name": "Employee Compensation & Bonus Allocation Audit Journey",
+  "domain": "Strategy & Commit",
+  "etom_l2": "Workforce Governance",
+  "etom_l3": "Compensation & Bonus Audit",
+  "oda_component": "ODA Operations (Comp)",
+  "target_system": "Workday Compensation / SAP",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 241,
+    "records_processed": 3000,
+    "error_rate_pct": 0
+  }
+}

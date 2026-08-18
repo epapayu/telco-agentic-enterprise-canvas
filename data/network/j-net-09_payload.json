@@ -1,0 +1,9 @@
+{
+  "enterprise_id": "ENT-TESLA-GIGA-01",
+  "private_5g_network_id": "P5G-CBRS-ZONE-4",
+  "device_type": "AUTONOMOUS_GUIDED_VEHICLE",
+  "measured_latency_ms": 3.8,
+  "sla_target_ms": 5,
+  "cbrs_grant_channel_mhz": 3620,
+  "sla_status": "COMPLIANT"
+}

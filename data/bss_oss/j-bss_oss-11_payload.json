@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-bss_oss-11",
+  "process_code": "BSSOSS-J11",
+  "process_name": "Convergent Charging System (CCS) Real-Time Rating Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Billing & Revenue Management",
+  "etom_l3": "Real-Time Charging & Rating",
+  "oda_component": "ODA Core Commerce (CCS)",
+  "target_system": "Amdocs Convergent Charging System",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 145,
+    "records_processed": 1000,
+    "error_rate_pct": 0
+  }
+}

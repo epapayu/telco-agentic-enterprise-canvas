@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-security-13",
+  "process_code": "SEC-J13",
+  "process_name": "Distributed Denial of Service (DDoS) Volumetric Scrubbing Journey",
+  "domain": "Assurance",
+  "etom_l2": "Security Management",
+  "etom_l3": "DDoS Mitigation & BGP Scrubbing",
+  "oda_component": "ODA Production (IP Security)",
+  "target_system": "Arbor Sightline / Cloudflare Magic Transit",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 169,
+    "records_processed": 1500,
+    "error_rate_pct": 0
+  }
+}

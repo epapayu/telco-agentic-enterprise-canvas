@@ -1,0 +1,10 @@
+{
+  "porting_id": "MNP-2026-90182",
+  "msisdn": "+14155559900",
+  "donor_network": "AT&T Mobility",
+  "recipient_network": "Telco Mobile",
+  "elapsed_time_minutes": 22,
+  "regulatory_sla_minutes": 120,
+  "sla_breached": false,
+  "status": "PORTING_COMPLETED_SUCCESSFULLY"
+}

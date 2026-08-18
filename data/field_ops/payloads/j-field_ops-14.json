@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-field_ops-14",
+  "process_code": "FIELD-J14",
+  "process_name": "Cell Site Generator Refueling & Routine Maintenance Journey",
+  "domain": "Assurance",
+  "etom_l2": "Resource Trouble Management",
+  "etom_l3": "Generator Fuel Logistics",
+  "oda_component": "ODA Operations (Facilities)",
+  "target_system": "Cummins PowerCommand / Oracle ERP",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 181,
+    "records_processed": 1750,
+    "error_rate_pct": 0
+  }
+}

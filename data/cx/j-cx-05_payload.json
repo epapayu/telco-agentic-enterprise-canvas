@@ -1,0 +1,18 @@
+{
+  "call_id": "CALL-2026-0728-9901",
+  "agent_id": "AGENT-4491",
+  "duration_seconds": 245,
+  "overall_qa_score": 92,
+  "sentiment_trajectory": [
+    "ANGRY",
+    "NEUTRAL",
+    "POSITIVE",
+    "DELIGHTED"
+  ],
+  "compliance_checklist": {
+    "mandatory_greeting_present": true,
+    "cdata_security_verified": true,
+    "resolution_confirmed": true
+  },
+  "coaching_tip": "Great empathy shown during initial 30 seconds when customer complained about speed."
+}

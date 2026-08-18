@@ -1,0 +1,16 @@
+{
+  "address_id": "ADDR-94107-102",
+  "individual_lines": [
+    "+14155550101",
+    "+14155550102",
+    "+14155550103"
+  ],
+  "current_total_spend_usd": 165,
+  "proposed_family_plan_spend_usd": 135,
+  "monthly_savings_usd": 30,
+  "included_perks": [
+    "Disney+ Premium",
+    "100GB Mobile Hotspot"
+  ],
+  "offer_status": "PRESENTED_IN_APP"
+}

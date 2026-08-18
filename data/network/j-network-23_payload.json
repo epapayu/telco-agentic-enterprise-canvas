@@ -1,0 +1,16 @@
+{
+  "cluster_id": "RAN-MANHATTAN-MIDTOWN-5G",
+  "sectors_analyzed": 142,
+  "congested_sectors": [
+    {
+      "cell_id": "GNB-NYC-1092-S1",
+      "frequency_band": "n77_3700MHz",
+      "current_prb_dl_utilization": 88.4,
+      "exhaustion_horizon_days": 42,
+      "recommendation": "CARRIER_AGGREGATION_ADD_N41_100MHZ",
+      "estimated_capex_usd": 12500
+    }
+  ],
+  "mimo_configuration": "64T64R_MASSIVE_MIMO",
+  "action_status": "SMO_RAPP_POLICY_DISPATCHED"
+}

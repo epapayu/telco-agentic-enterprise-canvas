@@ -1,0 +1,9 @@
+{
+  "source_database": "ORACLE_19C_CUSTOMER_DATA",
+  "target_database": "CLOUD_SPANNER_GLOBAL_CUSTOMERS",
+  "tables_converted": 400,
+  "stored_procedures_converted": 185,
+  "data_validation_match_pct": 100,
+  "annual_licensing_saved_usd": 6200000,
+  "status": "CUTOVER_APPROVED"
+}

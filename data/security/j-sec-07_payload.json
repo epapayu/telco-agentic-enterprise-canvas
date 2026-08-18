@@ -1,0 +1,9 @@
+{
+  "alert_id": "DLP-2026-9018",
+  "user_account": "CONTRACTOR-DEV-99",
+  "database_table": "SUBSCRIBER_PII_MASTER",
+  "query_rows_requested": 5000000,
+  "rows_exfiltrated_before_kill": 14200,
+  "session_killed_status": "KILL_SESSION_EXECUTED",
+  "ad_account_locked": true
+}

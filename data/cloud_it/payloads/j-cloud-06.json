@@ -1,0 +1,9 @@
+{
+  "scan_id": "FINOPS-2026-W30",
+  "unattached_disks_deleted": 120,
+  "idle_vms_stopped": 15,
+  "reclaimed_storage_tb": 50,
+  "monthly_cost_saved_usd": 18400,
+  "final_snapshots_retained": true,
+  "status": "CLEANUP_COMPLETED"
+}

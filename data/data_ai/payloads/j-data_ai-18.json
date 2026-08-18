@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-data_ai-18",
+  "process_code": "CDO-J18",
+  "process_name": "Vector Indexing & RAG Pipeline for Customer Care Knowledgebase Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Data Management",
+  "etom_l3": "Vector Search & RAG Indexing",
+  "oda_component": "ODA Intelligence (RAG Engine)",
+  "target_system": "Vertex AI Vector Search / LangChain",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 229,
+    "records_processed": 2750,
+    "error_rate_pct": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-sales_marketing-15",
+  "process_code": "SALES-J15",
+  "process_name": "E-Commerce Cart Abandonment Recovery & SMS Re-Engagement Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Digital Sales",
+  "etom_l3": "Cart Abandonment Recovery",
+  "oda_component": "ODA Engagement (E-Commerce)",
+  "target_system": "Adobe Experience Platform / Twilio",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 193,
+    "records_processed": 2000,
+    "error_rate_pct": 0
+  }
+}

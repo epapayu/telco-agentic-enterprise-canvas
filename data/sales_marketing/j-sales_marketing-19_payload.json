@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-sales_marketing-19",
+  "process_code": "SALES-J19",
+  "process_name": "Outbound Sales Campaign Compliance & Do-Not-Call Audit Journey",
+  "domain": "Assurance",
+  "etom_l2": "Marketing Management",
+  "etom_l3": "DNC Compliance Audit",
+  "oda_component": "ODA Engagement",
+  "target_system": "Gryphon Networks DNC / Contact Center AI",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 241,
+    "records_processed": 3000,
+    "error_rate_pct": 0
+  }
+}

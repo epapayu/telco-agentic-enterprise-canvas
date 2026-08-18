@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-b2b-19",
+  "process_code": "B2B-J19",
+  "process_name": "Private LTE/5G Spectrum Allocation & RF Audit Journey",
+  "domain": "Assurance",
+  "etom_l2": "Resource Performance Management",
+  "etom_l3": "Private Spectrum Audit",
+  "oda_component": "ODA Production (Private RAN)",
+  "target_system": "Celona Orchestrator / Nokia DAC",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 241,
+    "records_processed": 3000,
+    "error_rate_pct": 0
+  }
+}

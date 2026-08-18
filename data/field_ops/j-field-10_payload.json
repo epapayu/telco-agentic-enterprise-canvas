@@ -1,0 +1,9 @@
+{
+  "facility_id": "CO-CHICAGO-01",
+  "technician_id": "TECH-9901",
+  "work_order_verified": "WO-MAINT-88102",
+  "access_type": "BLE_BLUETOOTH_SMART_PASS",
+  "pass_validity_hours": 2,
+  "door_unlocked": true,
+  "status": "ENTRY_LOGGED_AND_MONITORED"
+}

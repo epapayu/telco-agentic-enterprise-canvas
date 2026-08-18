@@ -1,0 +1,9 @@
+{
+  "drone_mission_id": "ZIP-90182",
+  "requested_part": "100G_LR4_SFP_TRANSCEIVER",
+  "destination_tower": "TOWER-MT-ROCKY-08",
+  "flight_distance_km": 24.5,
+  "flight_time_minutes": 18,
+  "faa_utm_clearance": "APPROVED",
+  "status": "PARACHUTE_DROP_DELIVERED"
+}

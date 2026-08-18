@@ -1,0 +1,9 @@
+{
+  "feed_source": "CISA_STIX_TAXII_FEED",
+  "iocs_processed": 2000,
+  "ip_addresses_added": 1450,
+  "domains_added": 550,
+  "firewalls_updated": 450,
+  "fleet_push_duration_sec": 18,
+  "status": "IOC_BLOCKLIST_ACTIVE"
+}

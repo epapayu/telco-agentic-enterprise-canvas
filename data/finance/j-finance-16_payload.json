@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-finance-16",
+  "process_code": "FIN-J16",
+  "process_name": "Fraudulent Premium Rate Service (PRS) Billing Reversal Journey",
+  "domain": "Assurance",
+  "etom_l2": "Revenue Assurance",
+  "etom_l3": "Anti-Fraud & AIT Blocking",
+  "oda_component": "ODA Intelligence (Fraud)",
+  "target_system": "Subex Fraud Management / Araxxe",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 205,
+    "records_processed": 2250,
+    "error_rate_pct": 0
+  }
+}

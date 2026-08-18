@@ -1,0 +1,16 @@
+{
+  "plan_id": "CAP-CORE-5G-2026-Q3",
+  "region": "US-EAST-DC01",
+  "current_amf_tps": 42500,
+  "projected_peak_tps_90d": 78000,
+  "current_upf_throughput_gbps": 184.5,
+  "projected_upf_throughput_90d_gbps": 340,
+  "recommended_scaling": {
+    "amf_replicas": 8,
+    "smf_replicas": 6,
+    "upf_data_plane_instances": 4,
+    "node_pool_expansion": "gdc-edge-c2-highcpu-32"
+  },
+  "target_sla_latency_ms": 4.5,
+  "tmf_action": "TMF641_RESOURCE_ORDER_DISPATCH"
+}

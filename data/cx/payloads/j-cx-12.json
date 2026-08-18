@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-cx-12",
+  "process_code": "CX-J12",
+  "process_name": "Retail Store Appointment & Digital Check-In Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Retail Store Management",
+  "etom_l3": "Queue & Appointment Handling",
+  "oda_component": "ODA Engagement (Retail POS)",
+  "target_system": "Salesforce Retail Cloud",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 157,
+    "records_processed": 1250,
+    "error_rate_pct": 0
+  }
+}

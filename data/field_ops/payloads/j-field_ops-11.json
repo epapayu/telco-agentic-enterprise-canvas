@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-field_ops-11",
+  "process_code": "FIELD-J11",
+  "process_name": "Autonomous Drone Inspection of Remote Cell Towers Journey",
+  "domain": "Assurance",
+  "etom_l2": "Resource Trouble Management",
+  "etom_l3": "Drone Site Inspection",
+  "oda_component": "ODA Operations (Field Drones)",
+  "target_system": "Skydio Autonomy Platform / DroneDeploy",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 145,
+    "records_processed": 1000,
+    "error_rate_pct": 0
+  }
+}

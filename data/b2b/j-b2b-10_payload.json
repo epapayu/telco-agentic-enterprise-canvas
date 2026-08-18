@@ -1,0 +1,10 @@
+{
+  "client_name": "Amazon Web Services",
+  "subsea_cable_system": "FASTER-TRANS-PACIFIC",
+  "origin_pop": "Tokyo_POP_01",
+  "destination_pop": "Oregon_POP_04",
+  "previous_capacity_gbps": 10,
+  "scaled_capacity_gbps": 100,
+  "hourly_rate_usd": 120,
+  "status": "100G_CHANNEL_ACTIVE"
+}

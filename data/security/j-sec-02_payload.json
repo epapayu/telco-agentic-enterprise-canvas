@@ -1,0 +1,10 @@
+{
+  "incident_id": "IMSI-CATCHER-9901",
+  "detected_pci": 402,
+  "broadcast_mcc_mnc": "310410",
+  "cipher_downgrade_detected": "A5/0_NO_ENCRYPTION",
+  "triangulated_lat_long": "37.7749,-122.4194",
+  "estimated_location": "Black-van parked on 4th & Market St",
+  "law_enforcement_notified": true,
+  "status": "HANDOVER_BLOCKED_INVESTIGATING"
+}

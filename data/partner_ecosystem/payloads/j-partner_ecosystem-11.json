@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-partner_ecosystem-11",
+  "process_code": "PARTNER-J11",
+  "process_name": "B2B Cloud Marketplace App Onboarding & Testing Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Partner Relationship Management",
+  "etom_l3": "Marketplace App Onboarding",
+  "oda_component": "ODA Core Commerce (Marketplace)",
+  "target_system": "Tackloo Marketplace Portal / Apigee",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 145,
+    "records_processed": 1000,
+    "error_rate_pct": 0
+  }
+}

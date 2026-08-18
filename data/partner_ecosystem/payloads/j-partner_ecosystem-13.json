@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-partner_ecosystem-13",
+  "process_code": "PARTNER-J13",
+  "process_name": "Co-Marketing Campaign Fund (MDF) Approval & Audit Journey",
+  "domain": "Strategy & Commit",
+  "etom_l2": "Partner Management",
+  "etom_l3": "MDF Budget Management",
+  "oda_component": "ODA Engagement (Partner Portal)",
+  "target_system": "Impartner PRM / Salesforce",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 169,
+    "records_processed": 1500,
+    "error_rate_pct": 0
+  }
+}

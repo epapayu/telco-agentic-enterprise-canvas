@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-field_ops-17",
+  "process_code": "FIELD-J17",
+  "process_name": "Remote HVAC Cooling Unit Repair at Edge Data Centers Journey",
+  "domain": "Assurance",
+  "etom_l2": "Resource Trouble Management",
+  "etom_l3": "Edge Data Center HVAC Maintenance",
+  "oda_component": "ODA Operations (Facilities)",
+  "target_system": "Stulz HVAC Controller / Schneider Electric",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 217,
+    "records_processed": 2500,
+    "error_rate_pct": 0
+  }
+}

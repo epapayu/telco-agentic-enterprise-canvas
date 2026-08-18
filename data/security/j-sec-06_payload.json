@@ -1,0 +1,9 @@
+{
+  "audit_cycle": "2026-Q3-PAM-ROTATION",
+  "target_nodes_count": 1200,
+  "key_type": "RSA_4096_BIT",
+  "old_keys_revoked": 1200,
+  "ansible_playbook_success_pct": 100,
+  "compliance_standard": "ISO_27001_A.9.4.2",
+  "status": "SSH_KEYS_ROTATED_SUCCESSFULLY"
+}

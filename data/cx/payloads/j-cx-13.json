@@ -1,0 +1,16 @@
+{
+  "journey_id": "j-cx-13",
+  "process_code": "CX-J13",
+  "process_name": "Autonomous Broadband Installation Self-Activation Journey",
+  "domain": "Fulfillment",
+  "etom_l2": "Service Fulfilling",
+  "etom_l3": "Self-Installation Guidance",
+  "oda_component": "ODA Core Commerce (Order Management)",
+  "target_system": "Nokia Altiplano / Amdocs BSS",
+  "status": "SUCCESSFULLY_ORCHESTRATED",
+  "telemetry_metrics": {
+    "execution_time_ms": 169,
+    "records_processed": 1500,
+    "error_rate_pct": 0
+  }
+}

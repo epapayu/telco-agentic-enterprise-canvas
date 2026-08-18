@@ -1,0 +1,8 @@
+{
+  "vendor_name": "Zayo Group LLC",
+  "circuit_id": "ZAYO-DARK-FIBER-9901",
+  "outage_duration_minutes": 45,
+  "contracted_uptime_pct": 99.99,
+  "penalty_credit_requested_usd": 3800,
+  "status": "SLA_CREDIT_CLAIM_SUBMITTED"
+}

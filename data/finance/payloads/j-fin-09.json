@@ -1,0 +1,9 @@
+{
+  "filing_period": "2026-06",
+  "jurisdictions_filed": 50,
+  "total_usf_tax_usd": 8200000,
+  "total_e911_surcharges_usd": 2400000,
+  "total_state_sales_tax_usd": 4200000,
+  "total_remittance_usd": 14800000,
+  "status": "TAX_RETURNS_FILED_AND_REMITTED"
+}

@@ -1,0 +1,8 @@
+{
+  "supi": "208930000000001",
+  "ausf_node": "AUSF-EAST-01",
+  "failed_aka_attempts": 1000,
+  "failure_cause": "MAC_FAILURE_KEY_MISMATCH",
+  "temporary_freeze_duration_min": 30,
+  "usim_rekey_status": "OTA_REKEY_INITIATED"
+}

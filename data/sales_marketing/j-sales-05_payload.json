@@ -1,0 +1,8 @@
+{
+  "abandoned_cart_id": "CART-990182",
+  "customer_email": "user@example.com",
+  "cart_value_usd": 850,
+  "added_incentive": "WAIVED_35USD_ACTIVATION_FEE",
+  "recovery_link": "https://telecom.com/checkout/recover?token=xyz9901",
+  "conversion_status": "RECOVERED_CHECKOUT_COMPLETED"
+}
