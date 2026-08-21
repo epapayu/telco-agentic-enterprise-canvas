@@ -25,6 +25,12 @@ export interface AdkCodeTemplate {
   code: string;
 }
 
+export type TriggerExecutionMode = 
+  | 'Background Event-Driven' 
+  | 'Scheduled Batch' 
+  | 'Human-Triggered Copilot' 
+  | 'Hybrid (Event + HITL)';
+
 export interface AgentSpec {
   id: string;
   name: string;
@@ -32,6 +38,7 @@ export interface AgentSpec {
   subOrganization?: string;
   type: 'no-code' | 'high-code' | 'No-Code' | 'High-Code';
   complexity: 'Low' | 'Medium' | 'High' | 'Critical';
+  triggerMode?: TriggerExecutionMode;
   category: string;
   role: string;
   description: string;

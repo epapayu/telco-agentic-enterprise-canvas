@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import type { OperatingJourney, Directorate, AgentSpec, JourneyStep } from '../data/telcoData';
 import { TELCO_DIRECTORATES } from '../data/telcoData';
+import { determineTriggerMode, getTriggerBadgeConfig } from '../utils/agentDiagramUtils';
 import { 
   Workflow, Zap, Code, Sparkles, ChevronRight, 
   ArrowRight, Network, ChevronLeft
@@ -10,6 +11,7 @@ interface ProcessDiagramViewProps {
   journey: OperatingJourney;
   directorate: Directorate;
   onOpenAdkCode: (code: string, agentName: string, agentSpec?: AgentSpec) => void;
+  onOpenArchitectureDiagram?: (agent: AgentSpec) => void;
 }
 
 const resolveAgentSpec = (directorate: Directorate, agentInvolved?: string): AgentSpec | undefined => {
@@ -29,6 +31,7 @@ export const ProcessDiagramView: React.FC<ProcessDiagramViewProps> = ({
   journey,
   directorate,
   onOpenAdkCode,
+  onOpenArchitectureDiagram,
 }) => {
   const [selectedStepNumber, setSelectedStepNumber] = useState<number>(1);
   const [expandedGeminiSpec, setExpandedGeminiSpec] = useState<boolean>(false);
@@ -245,12 +248,20 @@ export const ProcessDiagramView: React.FC<ProcessDiagramViewProps> = ({
                 <span className="text-[10px] font-bold text-[#5f6368] uppercase tracking-wider block mb-1">
                   AI Agent Assignment & Action
                 </span>
-                {selectedStep.agentInvolved ? (
-                  isNoCodeAgent ? (
+                {selectedStep.agentInvolved ? (() => {
+                  const stepTriggerMode = selectedAgentSpec ? determineTriggerMode(selectedAgentSpec, isNoCodeAgent) : null;
+                  const stepTriggerBadge = stepTriggerMode ? getTriggerBadgeConfig(stepTriggerMode) : null;
+
+                  return isNoCodeAgent ? (
                     <div className="space-y-1.5">
                       <span className="text-xs font-bold text-[#137333] flex items-center gap-1 bg-[#e6f4ea] p-2 rounded-lg border border-[#ceead6]">
                         <Zap className="w-4 h-4 text-[#1e8e3e]" /> No-Code: {selectedAgentSpec?.name || selectedStep.agentInvolved}
                       </span>
+                      {stepTriggerBadge && (
+                        <span className={`text-[9px] font-extrabold px-2 py-0.5 rounded-full border inline-block ${stepTriggerBadge.bgClass} ${stepTriggerBadge.textClass} ${stepTriggerBadge.borderClass}`}>
+                          {stepTriggerBadge.label}
+                        </span>
+                      )}
                       {selectedAgentSpec?.mcpTools && selectedAgentSpec.mcpTools.length > 0 && (
                         <span className="text-[10px] font-bold text-purple-700 block">
                           Bound to {selectedAgentSpec.mcpTools.length} MCP Protocol Tools
@@ -262,18 +273,32 @@ export const ProcessDiagramView: React.FC<ProcessDiagramViewProps> = ({
                       <span className="text-xs font-bold text-[#1a73e8] flex items-center gap-1 bg-[#e8f0fe] p-2 rounded-lg border border-[#aecbfa]">
                         <Code className="w-4 h-4 text-[#1a73e8]" /> High-Code: {selectedAgentSpec?.name || selectedStep.agentInvolved}
                       </span>
+                      {stepTriggerBadge && (
+                        <span className={`text-[9px] font-extrabold px-2 py-0.5 rounded-full border inline-block ${stepTriggerBadge.bgClass} ${stepTriggerBadge.textClass} ${stepTriggerBadge.borderClass}`}>
+                          {stepTriggerBadge.label}
+                        </span>
+                      )}
                       <span className="text-[10px] font-bold text-[#5f6368] block">
                         Framework: {selectedAgentSpec?.adkFramework || 'Google ADK Python'}
                       </span>
                     </div>
-                  )
-                ) : (
+                  );
+                })() : (
                   <span className="text-xs text-[#5f6368] font-medium block">Core System Process (No Agent)</span>
                 )}
               </div>
 
               {/* Action Buttons */}
-              <div className="pt-2 border-t border-[#dadce0]/60">
+              <div className="pt-2 border-t border-[#dadce0]/60 space-y-1.5">
+                {selectedStep.agentInvolved && selectedAgentSpec && onOpenArchitectureDiagram && (
+                  <button
+                    onClick={() => onOpenArchitectureDiagram(selectedAgentSpec)}
+                    className="w-full py-1.5 px-2.5 rounded-lg bg-[#e8f0fe] border border-[#aecbfa] hover:bg-[#d2e3fc] text-[#1a73e8] text-[10px] font-bold transition-all flex items-center justify-center gap-1 shadow-2xs cursor-pointer"
+                  >
+                    <Network className="w-3.5 h-3.5 text-[#1a73e8]" /> View Agent Architecture Diagram
+                  </button>
+                )}
+
                 {selectedStep.agentInvolved && (
                   isNoCodeAgent ? (
                     <button

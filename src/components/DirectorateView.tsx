@@ -7,6 +7,8 @@ import { PayloadViewer } from './PayloadViewer';
 import { JourneyComparisonView } from './JourneyComparisonView';
 import { ProcessDiagramView } from './ProcessDiagramView';
 import { OrgChartDiagramView } from './OrgChartDiagramView';
+import { AgentArchitectureDiagramModal } from './AgentArchitectureDiagramModal';
+import { determineTriggerMode, getTriggerBadgeConfig } from '../utils/agentDiagramUtils';
 import { 
   CheckCircle2, Workflow, Zap, Code, Layers, 
   Copy, Network, Download, Sparkles, Wrench,
@@ -60,6 +62,7 @@ export const DirectorateView: React.FC<DirectorateViewProps> = ({
   const [copiedItem, setCopiedItem] = useState<string | null>(null);
   const [activeNoCodeStep, setActiveNoCodeStep] = useState<Record<string, number>>({});
   const [isSampleDataOpen, setIsSampleDataOpen] = useState<boolean>(false);
+  const [selectedArchitectureAgent, setSelectedArchitectureAgent] = useState<AgentSpec | null>(null);
 
   const handleCopyText = (text: string, labelKey: string) => {
     navigator.clipboard.writeText(text);
@@ -623,6 +626,7 @@ ${mcpToolsList.map((m) => `- ${m}`).join('\n')}
                     journey={selectedJourney}
                     directorate={directorate}
                     onOpenAdkCode={onOpenAdkCode}
+                    onOpenArchitectureDiagram={(agent) => setSelectedArchitectureAgent(agent)}
                   />
 
                   {/* Collapsible Sample Data Section for selected journey */}
@@ -697,6 +701,8 @@ ${mcpToolsList.map((m) => `- ${m}`).join('\n')}
                 const dataSourcesList = agent.dataSources || agent.geminiPromptSpec?.dataSourceBindings || [];
                 const mcpToolsList = agent.mcpTools || [];
                 const capabilitiesList = agent.capabilities || agent.geminiPromptSpec?.capabilities || [];
+                const triggerMode = determineTriggerMode(agent, true);
+                const triggerBadge = getTriggerBadgeConfig(triggerMode);
 
                 return (
                   <div
@@ -710,6 +716,9 @@ ${mcpToolsList.map((m) => `- ${m}`).join('\n')}
                           <span className="px-2.5 py-0.5 rounded-full bg-[#e6f4ea] text-[#137333] text-[10px] font-bold border border-[#ceead6] flex items-center gap-1">
                             <Zap className="w-3 h-3 text-[#1e8e3e]" /> No-Code Agent
                           </span>
+                          <span className={`text-[10px] ${triggerBadge.textClass} ${triggerBadge.bgClass} px-2.5 py-0.5 rounded-full font-bold border ${triggerBadge.borderClass}`}>
+                            {triggerBadge.label}
+                          </span>
                           <span className="text-[10px] text-[#3c4043] bg-[#f1f3f4] px-2.5 py-0.5 rounded font-bold border border-[#dadce0]">
                             {agent.category}
                           </span>
@@ -722,6 +731,13 @@ ${mcpToolsList.map((m) => `- ${m}`).join('\n')}
                       </div>
 
                       <div className="flex items-center gap-2 shrink-0 flex-wrap">
+                                                <button
+                          onClick={() => setSelectedArchitectureAgent(agent)}
+                          className="px-3.5 py-1.5 rounded-xl bg-[#e6f4ea] text-[#137333] hover:bg-[#ceead6] text-xs font-bold flex items-center gap-1.5 transition-all border border-[#ceead6] shadow-2xs"
+                        >
+                          <Network className="w-3.5 h-3.5 text-[#1e8e3e]" /> Architecture Diagram
+                        </button>
+
                         <button
                           onClick={() => handleCopyFullSetupSpec(agent)}
                           className="px-3.5 py-1.5 rounded-xl bg-[#137333] text-white hover:bg-[#0d5223] text-xs font-bold flex items-center gap-1.5 transition-all shadow-xs"
@@ -1082,16 +1098,23 @@ ${mcpToolsList.map((m) => `- ${m}`).join('\n')}
           {/* TAB 3: HIGH-CODE GOOGLE ADK AGENTS */}
           {activeTab === 'highcode' && (
             <div className="grid grid-cols-1 gap-4">
-              {highCodeAgents.map((agent) => (
+              {highCodeAgents.map((agent) => {
+                const triggerMode = determineTriggerMode(agent, false);
+                const triggerBadge = getTriggerBadgeConfig(triggerMode);
+
+                return (
                 <div
                   key={agent.id}
                   className="bg-white p-5 rounded-2xl border border-[#dadce0] space-y-4 shadow-xs"
                 >
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#dadce0] pb-3">
                     <div className="space-y-1">
-                      <div className="flex items-center gap-2">
+                      <div className="flex items-center gap-2 flex-wrap">
                         <span className="px-2.5 py-0.5 rounded-full bg-[#e8f0fe] text-[#1a73e8] text-[10px] font-bold border border-[#aecbfa] flex items-center gap-1">
                           <Code className="w-3 h-3 text-[#1a73e8]" /> {agent.adkFramework || 'Google ADK (Python)'}
+                        </span>
+                        <span className={`text-[10px] ${triggerBadge.textClass} ${triggerBadge.bgClass} px-2.5 py-0.5 rounded-full font-bold border ${triggerBadge.borderClass}`}>
+                          {triggerBadge.label}
                         </span>
                         <span className="text-[10px] text-[#1a73e8] bg-[#e8f0fe] px-2 py-0.5 rounded border border-[#aecbfa] font-bold">
                           Complexity: {agent.complexity}
@@ -1101,6 +1124,13 @@ ${mcpToolsList.map((m) => `- ${m}`).join('\n')}
                     </div>
 
                     <div className="flex items-center gap-2 flex-wrap">
+                                            <button
+                        onClick={() => setSelectedArchitectureAgent(agent)}
+                        className="px-3 py-1.5 rounded-xl bg-[#e8f0fe] text-[#1a73e8] hover:bg-[#d2e3fc] text-xs font-bold flex items-center gap-1.5 transition-all border border-[#aecbfa] shadow-2xs"
+                      >
+                        <Network className="w-3.5 h-3.5 text-[#1a73e8]" /> Architecture Diagram
+                      </button>
+
                       <button
                         onClick={() => handleDownloadAgentPy(agent)}
                         className="px-3 py-1.5 rounded-xl bg-white border border-[#dadce0] text-[#3c4043] hover:text-[#202124] hover:bg-[#f1f3f4] text-xs font-bold flex items-center gap-1.5 transition-all shadow-xs"
@@ -1166,11 +1196,20 @@ ${mcpToolsList.map((m) => `- ${m}`).join('\n')}
                     </div>
                   )}
                 </div>
-              ))}
+                );
+              })}
             </div>
           )}
         </div>
       </div>
+      {selectedArchitectureAgent && (
+        <AgentArchitectureDiagramModal
+          agent={selectedArchitectureAgent}
+          directorate={directorate}
+          onClose={() => setSelectedArchitectureAgent(null)}
+          onOpenAdkCode={onOpenAdkCode}
+        />
+      )}
     </div>
   );
 };
